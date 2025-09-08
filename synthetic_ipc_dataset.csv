@@ -1,0 +1,2001 @@
+Incident ID,Incident Description,IPC Sections Applied
+INC-00001,A person was murdered in broad daylight.,"IPC 379, IPC 354, IPC 420"
+INC-00002,An attempt to murder was thwarted by the police.,"IPC 420, IPC 323"
+INC-00003,Hurt caused during a heated altercation.,IPC 323
+INC-00004,The assailant assaulted a woman in the market.,"IPC 379, IPC 302"
+INC-00005,A person was grievously injured in a fight.,"IPC 392, IPC 420"
+INC-00006,The victim was attacked with a sharp weapon.,"IPC 325, IPC 304, IPC 302"
+INC-00007,A person was murdered in broad daylight.,"IPC 354, IPC 307, IPC 392"
+INC-00008,Hurt caused during a heated altercation.,"IPC 307, IPC 304, IPC 302"
+INC-00009,The assailant assaulted a woman in the market.,IPC 324
+INC-00010,A person was grievously injured in a fight.,IPC 325
+INC-00011,A robbery was carried out at the local bank.,IPC 420
+INC-00012,A man was caught cheating someone in a business deal.,IPC 323
+INC-00013,A man was caught cheating someone in a business deal.,"IPC 392, IPC 420"
+INC-00014,Domestic violence case reported by the wife.,"IPC 324, IPC 498A"
+INC-00015,A person was murdered in broad daylight.,IPC 420
+INC-00016,An attempt to murder was thwarted by the police.,"IPC 324, IPC 392, IPC 325"
+INC-00017,A person was murdered in broad daylight.,"IPC 498A, IPC 354, IPC 392"
+INC-00018,An attempt to murder was thwarted by the police.,"IPC 302, IPC 323"
+INC-00019,A person was murdered in broad daylight.,IPC 354
+INC-00020,Domestic violence case reported by the wife.,"IPC 302, IPC 379"
+INC-00021,A robbery was carried out at the local bank.,"IPC 392, IPC 354"
+INC-00022,A person was murdered in broad daylight.,"IPC 420, IPC 302, IPC 325"
+INC-00023,The assailant assaulted a woman in the market.,"IPC 498A, IPC 324, IPC 325"
+INC-00024,A car was stolen from the parking lot.,IPC 325
+INC-00025,A person was grievously injured in a fight.,"IPC 379, IPC 498A, IPC 302"
+INC-00026,A robbery was carried out at the local bank.,"IPC 354, IPC 304"
+INC-00027,An attempt to murder was thwarted by the police.,IPC 420
+INC-00028,A person was murdered in broad daylight.,IPC 304
+INC-00029,Domestic violence case reported by the wife.,IPC 392
+INC-00030,A robbery was carried out at the local bank.,IPC 324
+INC-00031,A person was murdered in broad daylight.,IPC 498A
+INC-00032,Domestic violence case reported by the wife.,"IPC 354, IPC 302, IPC 498A"
+INC-00033,Domestic violence case reported by the wife.,"IPC 304, IPC 307"
+INC-00034,A person was murdered in broad daylight.,"IPC 354, IPC 379, IPC 325"
+INC-00035,The assailant assaulted a woman in the market.,"IPC 379, IPC 302"
+INC-00036,Hurt caused during a heated altercation.,IPC 323
+INC-00037,Domestic violence case reported by the wife.,IPC 379
+INC-00038,A robbery was carried out at the local bank.,"IPC 324, IPC 325, IPC 498A"
+INC-00039,A robbery was carried out at the local bank.,"IPC 307, IPC 379, IPC 392"
+INC-00040,A robbery was carried out at the local bank.,"IPC 302, IPC 304, IPC 498A"
+INC-00041,A person was murdered in broad daylight.,"IPC 302, IPC 325, IPC 354"
+INC-00042,A robbery was carried out at the local bank.,"IPC 379, IPC 307, IPC 498A"
+INC-00043,An attempt to murder was thwarted by the police.,IPC 304
+INC-00044,Hurt caused during a heated altercation.,"IPC 307, IPC 302"
+INC-00045,An attempt to murder was thwarted by the police.,"IPC 379, IPC 304, IPC 325"
+INC-00046,A car was stolen from the parking lot.,"IPC 302, IPC 420"
+INC-00047,The victim was attacked with a sharp weapon.,"IPC 324, IPC 392, IPC 498A"
+INC-00048,Hurt caused during a heated altercation.,"IPC 420, IPC 307"
+INC-00049,A robbery was carried out at the local bank.,"IPC 354, IPC 304"
+INC-00050,An attempt to murder was thwarted by the police.,"IPC 325, IPC 302"
+INC-00051,Hurt caused during a heated altercation.,"IPC 379, IPC 420"
+INC-00052,An attempt to murder was thwarted by the police.,"IPC 302, IPC 392, IPC 323"
+INC-00053,A car was stolen from the parking lot.,IPC 324
+INC-00054,The victim was attacked with a sharp weapon.,IPC 307
+INC-00055,A person was grievously injured in a fight.,IPC 354
+INC-00056,The assailant assaulted a woman in the market.,"IPC 420, IPC 323, IPC 302"
+INC-00057,A robbery was carried out at the local bank.,"IPC 323, IPC 307"
+INC-00058,A robbery was carried out at the local bank.,IPC 304
+INC-00059,A robbery was carried out at the local bank.,"IPC 379, IPC 498A"
+INC-00060,The assailant assaulted a woman in the market.,IPC 379
+INC-00061,A person was grievously injured in a fight.,IPC 420
+INC-00062,An attempt to murder was thwarted by the police.,"IPC 325, IPC 324, IPC 420"
+INC-00063,A robbery was carried out at the local bank.,IPC 304
+INC-00064,A robbery was carried out at the local bank.,IPC 323
+INC-00065,An attempt to murder was thwarted by the police.,"IPC 325, IPC 307, IPC 354"
+INC-00066,The victim was attacked with a sharp weapon.,IPC 307
+INC-00067,A man was caught cheating someone in a business deal.,"IPC 324, IPC 307, IPC 354"
+INC-00068,The assailant assaulted a woman in the market.,"IPC 307, IPC 420, IPC 304"
+INC-00069,An attempt to murder was thwarted by the police.,"IPC 392, IPC 323, IPC 302"
+INC-00070,A robbery was carried out at the local bank.,"IPC 325, IPC 354, IPC 379"
+INC-00071,The victim was attacked with a sharp weapon.,"IPC 392, IPC 304, IPC 307"
+INC-00072,A robbery was carried out at the local bank.,IPC 304
+INC-00073,Hurt caused during a heated altercation.,"IPC 498A, IPC 323"
+INC-00074,Domestic violence case reported by the wife.,IPC 420
+INC-00075,A person was murdered in broad daylight.,"IPC 323, IPC 354"
+INC-00076,Domestic violence case reported by the wife.,IPC 392
+INC-00077,A robbery was carried out at the local bank.,"IPC 325, IPC 302"
+INC-00078,A man was caught cheating someone in a business deal.,IPC 392
+INC-00079,The assailant assaulted a woman in the market.,"IPC 307, IPC 420"
+INC-00080,A person was murdered in broad daylight.,"IPC 354, IPC 304, IPC 392"
+INC-00081,Domestic violence case reported by the wife.,"IPC 420, IPC 379"
+INC-00082,A car was stolen from the parking lot.,"IPC 323, IPC 354, IPC 325"
+INC-00083,The victim was attacked with a sharp weapon.,IPC 302
+INC-00084,The assailant assaulted a woman in the market.,"IPC 324, IPC 325"
+INC-00085,A robbery was carried out at the local bank.,"IPC 354, IPC 420"
+INC-00086,Domestic violence case reported by the wife.,"IPC 325, IPC 324"
+INC-00087,A person was grievously injured in a fight.,"IPC 325, IPC 323, IPC 302"
+INC-00088,The victim was attacked with a sharp weapon.,IPC 302
+INC-00089,Domestic violence case reported by the wife.,"IPC 420, IPC 324, IPC 325"
+INC-00090,A man was caught cheating someone in a business deal.,"IPC 323, IPC 325"
+INC-00091,A robbery was carried out at the local bank.,IPC 392
+INC-00092,Hurt caused during a heated altercation.,IPC 325
+INC-00093,The victim was attacked with a sharp weapon.,"IPC 324, IPC 325"
+INC-00094,An attempt to murder was thwarted by the police.,"IPC 498A, IPC 323, IPC 302"
+INC-00095,Domestic violence case reported by the wife.,IPC 392
+INC-00096,A person was grievously injured in a fight.,"IPC 324, IPC 392, IPC 325"
+INC-00097,A robbery was carried out at the local bank.,"IPC 325, IPC 302"
+INC-00098,A man was caught cheating someone in a business deal.,"IPC 324, IPC 379, IPC 302"
+INC-00099,A robbery was carried out at the local bank.,"IPC 325, IPC 323, IPC 324"
+INC-00100,A robbery was carried out at the local bank.,IPC 498A
+INC-00101,A man was caught cheating someone in a business deal.,"IPC 392, IPC 498A, IPC 304"
+INC-00102,An attempt to murder was thwarted by the police.,"IPC 354, IPC 324"
+INC-00103,A person was murdered in broad daylight.,IPC 354
+INC-00104,Hurt caused during a heated altercation.,"IPC 307, IPC 304"
+INC-00105,An attempt to murder was thwarted by the police.,"IPC 498A, IPC 354, IPC 392"
+INC-00106,The assailant assaulted a woman in the market.,IPC 379
+INC-00107,The victim was attacked with a sharp weapon.,"IPC 325, IPC 498A, IPC 304"
+INC-00108,The assailant assaulted a woman in the market.,"IPC 392, IPC 323, IPC 302"
+INC-00109,The assailant assaulted a woman in the market.,"IPC 354, IPC 307"
+INC-00110,A man was caught cheating someone in a business deal.,"IPC 354, IPC 325"
+INC-00111,A man was caught cheating someone in a business deal.,IPC 307
+INC-00112,The assailant assaulted a woman in the market.,"IPC 323, IPC 325, IPC 354"
+INC-00113,A car was stolen from the parking lot.,"IPC 323, IPC 325, IPC 354"
+INC-00114,Domestic violence case reported by the wife.,IPC 379
+INC-00115,A robbery was carried out at the local bank.,"IPC 307, IPC 325"
+INC-00116,An attempt to murder was thwarted by the police.,IPC 379
+INC-00117,A man was caught cheating someone in a business deal.,"IPC 304, IPC 324, IPC 302"
+INC-00118,A robbery was carried out at the local bank.,IPC 307
+INC-00119,The victim was attacked with a sharp weapon.,IPC 392
+INC-00120,A person was grievously injured in a fight.,"IPC 324, IPC 354, IPC 302"
+INC-00121,A man was caught cheating someone in a business deal.,"IPC 302, IPC 498A"
+INC-00122,Hurt caused during a heated altercation.,IPC 354
+INC-00123,Domestic violence case reported by the wife.,"IPC 379, IPC 420"
+INC-00124,A person was murdered in broad daylight.,IPC 354
+INC-00125,The assailant assaulted a woman in the market.,"IPC 498A, IPC 323, IPC 325"
+INC-00126,An attempt to murder was thwarted by the police.,"IPC 392, IPC 302"
+INC-00127,The assailant assaulted a woman in the market.,"IPC 498A, IPC 379"
+INC-00128,The victim was attacked with a sharp weapon.,"IPC 307, IPC 420"
+INC-00129,A car was stolen from the parking lot.,"IPC 392, IPC 302"
+INC-00130,A person was grievously injured in a fight.,"IPC 498A, IPC 304, IPC 420"
+INC-00131,An attempt to murder was thwarted by the police.,"IPC 304, IPC 498A, IPC 324"
+INC-00132,The victim was attacked with a sharp weapon.,"IPC 498A, IPC 323"
+INC-00133,A car was stolen from the parking lot.,IPC 324
+INC-00134,Domestic violence case reported by the wife.,IPC 420
+INC-00135,A person was grievously injured in a fight.,"IPC 302, IPC 304, IPC 324"
+INC-00136,An attempt to murder was thwarted by the police.,IPC 392
+INC-00137,A man was caught cheating someone in a business deal.,"IPC 420, IPC 302"
+INC-00138,A robbery was carried out at the local bank.,IPC 302
+INC-00139,A robbery was carried out at the local bank.,"IPC 307, IPC 323"
+INC-00140,Hurt caused during a heated altercation.,"IPC 379, IPC 323"
+INC-00141,Hurt caused during a heated altercation.,IPC 307
+INC-00142,Domestic violence case reported by the wife.,IPC 324
+INC-00143,A robbery was carried out at the local bank.,IPC 325
+INC-00144,Hurt caused during a heated altercation.,IPC 323
+INC-00145,Domestic violence case reported by the wife.,"IPC 392, IPC 324"
+INC-00146,A person was murdered in broad daylight.,IPC 324
+INC-00147,The assailant assaulted a woman in the market.,"IPC 302, IPC 324, IPC 323"
+INC-00148,Domestic violence case reported by the wife.,"IPC 307, IPC 498A"
+INC-00149,A person was murdered in broad daylight.,"IPC 379, IPC 354, IPC 420"
+INC-00150,A man was caught cheating someone in a business deal.,IPC 379
+INC-00151,The assailant assaulted a woman in the market.,"IPC 324, IPC 304"
+INC-00152,A car was stolen from the parking lot.,"IPC 379, IPC 324"
+INC-00153,A person was grievously injured in a fight.,"IPC 379, IPC 324, IPC 304"
+INC-00154,A car was stolen from the parking lot.,"IPC 324, IPC 325, IPC 304"
+INC-00155,A robbery was carried out at the local bank.,"IPC 498A, IPC 325"
+INC-00156,The assailant assaulted a woman in the market.,"IPC 324, IPC 354, IPC 392"
+INC-00157,The victim was attacked with a sharp weapon.,"IPC 307, IPC 392"
+INC-00158,Hurt caused during a heated altercation.,"IPC 354, IPC 325"
+INC-00159,Domestic violence case reported by the wife.,IPC 379
+INC-00160,A man was caught cheating someone in a business deal.,IPC 498A
+INC-00161,An attempt to murder was thwarted by the police.,"IPC 420, IPC 498A"
+INC-00162,Hurt caused during a heated altercation.,IPC 302
+INC-00163,A car was stolen from the parking lot.,IPC 420
+INC-00164,A man was caught cheating someone in a business deal.,"IPC 379, IPC 302"
+INC-00165,The assailant assaulted a woman in the market.,IPC 323
+INC-00166,An attempt to murder was thwarted by the police.,"IPC 379, IPC 354, IPC 302"
+INC-00167,The victim was attacked with a sharp weapon.,"IPC 302, IPC 392"
+INC-00168,A robbery was carried out at the local bank.,IPC 325
+INC-00169,A person was grievously injured in a fight.,"IPC 498A, IPC 323, IPC 302"
+INC-00170,Hurt caused during a heated altercation.,IPC 304
+INC-00171,A person was grievously injured in a fight.,"IPC 498A, IPC 392"
+INC-00172,A robbery was carried out at the local bank.,IPC 323
+INC-00173,A robbery was carried out at the local bank.,"IPC 392, IPC 304"
+INC-00174,The victim was attacked with a sharp weapon.,"IPC 392, IPC 307, IPC 323"
+INC-00175,Domestic violence case reported by the wife.,IPC 325
+INC-00176,The assailant assaulted a woman in the market.,"IPC 324, IPC 498A"
+INC-00177,A person was murdered in broad daylight.,"IPC 304, IPC 325"
+INC-00178,A person was murdered in broad daylight.,"IPC 392, IPC 498A, IPC 323"
+INC-00179,The victim was attacked with a sharp weapon.,"IPC 392, IPC 304, IPC 323"
+INC-00180,The victim was attacked with a sharp weapon.,"IPC 420, IPC 302, IPC 354"
+INC-00181,The assailant assaulted a woman in the market.,IPC 420
+INC-00182,The victim was attacked with a sharp weapon.,"IPC 392, IPC 420, IPC 324"
+INC-00183,A robbery was carried out at the local bank.,"IPC 498A, IPC 392"
+INC-00184,The victim was attacked with a sharp weapon.,"IPC 354, IPC 302"
+INC-00185,Domestic violence case reported by the wife.,"IPC 302, IPC 325, IPC 498A"
+INC-00186,A person was grievously injured in a fight.,IPC 324
+INC-00187,Domestic violence case reported by the wife.,"IPC 354, IPC 324, IPC 392"
+INC-00188,The victim was attacked with a sharp weapon.,IPC 307
+INC-00189,A car was stolen from the parking lot.,IPC 304
+INC-00190,The assailant assaulted a woman in the market.,"IPC 307, IPC 392, IPC 354"
+INC-00191,A car was stolen from the parking lot.,"IPC 302, IPC 324"
+INC-00192,The victim was attacked with a sharp weapon.,IPC 420
+INC-00193,A person was grievously injured in a fight.,"IPC 307, IPC 325, IPC 392"
+INC-00194,The victim was attacked with a sharp weapon.,"IPC 302, IPC 323, IPC 392"
+INC-00195,A person was murdered in broad daylight.,"IPC 420, IPC 302"
+INC-00196,Domestic violence case reported by the wife.,IPC 307
+INC-00197,Domestic violence case reported by the wife.,"IPC 325, IPC 498A, IPC 304"
+INC-00198,The assailant assaulted a woman in the market.,"IPC 420, IPC 307"
+INC-00199,The assailant assaulted a woman in the market.,IPC 379
+INC-00200,A car was stolen from the parking lot.,"IPC 307, IPC 420, IPC 354"
+INC-00201,A person was grievously injured in a fight.,"IPC 325, IPC 420, IPC 323"
+INC-00202,Domestic violence case reported by the wife.,IPC 498A
+INC-00203,Domestic violence case reported by the wife.,"IPC 307, IPC 304, IPC 498A"
+INC-00204,Hurt caused during a heated altercation.,IPC 379
+INC-00205,The victim was attacked with a sharp weapon.,"IPC 304, IPC 325, IPC 307"
+INC-00206,An attempt to murder was thwarted by the police.,"IPC 323, IPC 392, IPC 379"
+INC-00207,A man was caught cheating someone in a business deal.,"IPC 392, IPC 379"
+INC-00208,A robbery was carried out at the local bank.,IPC 304
+INC-00209,The victim was attacked with a sharp weapon.,"IPC 304, IPC 392"
+INC-00210,Domestic violence case reported by the wife.,IPC 307
+INC-00211,Domestic violence case reported by the wife.,"IPC 302, IPC 354, IPC 420"
+INC-00212,A robbery was carried out at the local bank.,IPC 325
+INC-00213,A person was grievously injured in a fight.,IPC 307
+INC-00214,Hurt caused during a heated altercation.,IPC 354
+INC-00215,The assailant assaulted a woman in the market.,"IPC 420, IPC 354, IPC 302"
+INC-00216,A car was stolen from the parking lot.,"IPC 379, IPC 420"
+INC-00217,Domestic violence case reported by the wife.,"IPC 307, IPC 304"
+INC-00218,Hurt caused during a heated altercation.,"IPC 324, IPC 420, IPC 325"
+INC-00219,Domestic violence case reported by the wife.,"IPC 325, IPC 420"
+INC-00220,An attempt to murder was thwarted by the police.,"IPC 379, IPC 307, IPC 392"
+INC-00221,Hurt caused during a heated altercation.,"IPC 302, IPC 392, IPC 420"
+INC-00222,An attempt to murder was thwarted by the police.,IPC 325
+INC-00223,A man was caught cheating someone in a business deal.,IPC 420
+INC-00224,A robbery was carried out at the local bank.,"IPC 304, IPC 324, IPC 354"
+INC-00225,An attempt to murder was thwarted by the police.,IPC 379
+INC-00226,The victim was attacked with a sharp weapon.,IPC 304
+INC-00227,Domestic violence case reported by the wife.,"IPC 325, IPC 392"
+INC-00228,Domestic violence case reported by the wife.,"IPC 379, IPC 307, IPC 324"
+INC-00229,The assailant assaulted a woman in the market.,"IPC 304, IPC 379"
+INC-00230,A car was stolen from the parking lot.,"IPC 307, IPC 302, IPC 304"
+INC-00231,An attempt to murder was thwarted by the police.,"IPC 302, IPC 307, IPC 324"
+INC-00232,A person was grievously injured in a fight.,"IPC 302, IPC 325, IPC 379"
+INC-00233,An attempt to murder was thwarted by the police.,IPC 392
+INC-00234,A car was stolen from the parking lot.,IPC 354
+INC-00235,The victim was attacked with a sharp weapon.,IPC 324
+INC-00236,An attempt to murder was thwarted by the police.,IPC 354
+INC-00237,A car was stolen from the parking lot.,"IPC 420, IPC 302, IPC 325"
+INC-00238,A robbery was carried out at the local bank.,"IPC 307, IPC 354, IPC 498A"
+INC-00239,The assailant assaulted a woman in the market.,"IPC 323, IPC 379"
+INC-00240,A person was murdered in broad daylight.,IPC 379
+INC-00241,The victim was attacked with a sharp weapon.,"IPC 392, IPC 324"
+INC-00242,A person was grievously injured in a fight.,"IPC 323, IPC 392"
+INC-00243,The victim was attacked with a sharp weapon.,IPC 354
+INC-00244,The victim was attacked with a sharp weapon.,"IPC 302, IPC 379"
+INC-00245,The assailant assaulted a woman in the market.,"IPC 392, IPC 323"
+INC-00246,The victim was attacked with a sharp weapon.,"IPC 420, IPC 379"
+INC-00247,A person was grievously injured in a fight.,IPC 325
+INC-00248,An attempt to murder was thwarted by the police.,"IPC 307, IPC 392"
+INC-00249,Domestic violence case reported by the wife.,"IPC 379, IPC 354, IPC 392"
+INC-00250,The victim was attacked with a sharp weapon.,"IPC 498A, IPC 379, IPC 420"
+INC-00251,A man was caught cheating someone in a business deal.,"IPC 498A, IPC 307, IPC 379"
+INC-00252,Domestic violence case reported by the wife.,IPC 420
+INC-00253,A robbery was carried out at the local bank.,IPC 325
+INC-00254,Hurt caused during a heated altercation.,"IPC 392, IPC 304"
+INC-00255,A robbery was carried out at the local bank.,IPC 324
+INC-00256,A person was murdered in broad daylight.,IPC 323
+INC-00257,A person was grievously injured in a fight.,"IPC 304, IPC 307"
+INC-00258,Hurt caused during a heated altercation.,"IPC 379, IPC 324"
+INC-00259,The victim was attacked with a sharp weapon.,IPC 304
+INC-00260,An attempt to murder was thwarted by the police.,"IPC 302, IPC 325"
+INC-00261,The assailant assaulted a woman in the market.,"IPC 307, IPC 325, IPC 324"
+INC-00262,Domestic violence case reported by the wife.,IPC 323
+INC-00263,The assailant assaulted a woman in the market.,"IPC 354, IPC 324"
+INC-00264,A robbery was carried out at the local bank.,"IPC 304, IPC 354"
+INC-00265,A person was murdered in broad daylight.,IPC 392
+INC-00266,The victim was attacked with a sharp weapon.,IPC 324
+INC-00267,A robbery was carried out at the local bank.,"IPC 307, IPC 420, IPC 498A"
+INC-00268,The victim was attacked with a sharp weapon.,"IPC 304, IPC 498A"
+INC-00269,A person was grievously injured in a fight.,IPC 420
+INC-00270,An attempt to murder was thwarted by the police.,"IPC 379, IPC 304, IPC 324"
+INC-00271,An attempt to murder was thwarted by the police.,IPC 307
+INC-00272,The assailant assaulted a woman in the market.,IPC 420
+INC-00273,An attempt to murder was thwarted by the police.,IPC 392
+INC-00274,A person was murdered in broad daylight.,"IPC 323, IPC 392, IPC 302"
+INC-00275,A person was grievously injured in a fight.,"IPC 392, IPC 420, IPC 304"
+INC-00276,A man was caught cheating someone in a business deal.,"IPC 354, IPC 392"
+INC-00277,The victim was attacked with a sharp weapon.,"IPC 498A, IPC 392, IPC 323"
+INC-00278,A man was caught cheating someone in a business deal.,"IPC 323, IPC 304, IPC 307"
+INC-00279,A person was murdered in broad daylight.,"IPC 324, IPC 498A"
+INC-00280,An attempt to murder was thwarted by the police.,IPC 420
+INC-00281,A car was stolen from the parking lot.,"IPC 302, IPC 420"
+INC-00282,A person was grievously injured in a fight.,"IPC 379, IPC 304"
+INC-00283,Domestic violence case reported by the wife.,"IPC 392, IPC 498A, IPC 325"
+INC-00284,The victim was attacked with a sharp weapon.,"IPC 324, IPC 379"
+INC-00285,A man was caught cheating someone in a business deal.,"IPC 498A, IPC 392"
+INC-00286,A car was stolen from the parking lot.,"IPC 379, IPC 420, IPC 325"
+INC-00287,A person was grievously injured in a fight.,"IPC 302, IPC 325, IPC 379"
+INC-00288,An attempt to murder was thwarted by the police.,"IPC 324, IPC 323, IPC 392"
+INC-00289,The victim was attacked with a sharp weapon.,"IPC 498A, IPC 324, IPC 302"
+INC-00290,The victim was attacked with a sharp weapon.,IPC 325
+INC-00291,The victim was attacked with a sharp weapon.,IPC 323
+INC-00292,Hurt caused during a heated altercation.,"IPC 304, IPC 302, IPC 420"
+INC-00293,Domestic violence case reported by the wife.,"IPC 354, IPC 302, IPC 323"
+INC-00294,Hurt caused during a heated altercation.,IPC 302
+INC-00295,A man was caught cheating someone in a business deal.,"IPC 302, IPC 392"
+INC-00296,An attempt to murder was thwarted by the police.,"IPC 325, IPC 420"
+INC-00297,A robbery was carried out at the local bank.,"IPC 304, IPC 392, IPC 354"
+INC-00298,A person was grievously injured in a fight.,"IPC 304, IPC 498A, IPC 392"
+INC-00299,A person was grievously injured in a fight.,"IPC 304, IPC 392, IPC 302"
+INC-00300,A car was stolen from the parking lot.,"IPC 325, IPC 420"
+INC-00301,A car was stolen from the parking lot.,IPC 307
+INC-00302,Hurt caused during a heated altercation.,IPC 392
+INC-00303,A person was grievously injured in a fight.,"IPC 307, IPC 498A"
+INC-00304,Domestic violence case reported by the wife.,"IPC 302, IPC 420"
+INC-00305,Hurt caused during a heated altercation.,IPC 420
+INC-00306,Domestic violence case reported by the wife.,IPC 325
+INC-00307,An attempt to murder was thwarted by the police.,"IPC 392, IPC 307"
+INC-00308,Domestic violence case reported by the wife.,"IPC 392, IPC 379"
+INC-00309,A person was murdered in broad daylight.,IPC 302
+INC-00310,A car was stolen from the parking lot.,"IPC 323, IPC 304, IPC 325"
+INC-00311,The assailant assaulted a woman in the market.,"IPC 379, IPC 392, IPC 323"
+INC-00312,An attempt to murder was thwarted by the police.,"IPC 420, IPC 379"
+INC-00313,Hurt caused during a heated altercation.,"IPC 354, IPC 392, IPC 304"
+INC-00314,The assailant assaulted a woman in the market.,"IPC 323, IPC 354, IPC 325"
+INC-00315,A robbery was carried out at the local bank.,"IPC 324, IPC 354"
+INC-00316,A person was grievously injured in a fight.,IPC 498A
+INC-00317,The assailant assaulted a woman in the market.,"IPC 325, IPC 392, IPC 420"
+INC-00318,Hurt caused during a heated altercation.,IPC 323
+INC-00319,A car was stolen from the parking lot.,"IPC 307, IPC 420, IPC 323"
+INC-00320,A person was murdered in broad daylight.,IPC 302
+INC-00321,Hurt caused during a heated altercation.,"IPC 498A, IPC 323"
+INC-00322,The victim was attacked with a sharp weapon.,IPC 420
+INC-00323,The victim was attacked with a sharp weapon.,IPC 302
+INC-00324,A man was caught cheating someone in a business deal.,IPC 379
+INC-00325,Hurt caused during a heated altercation.,IPC 304
+INC-00326,An attempt to murder was thwarted by the police.,IPC 324
+INC-00327,The assailant assaulted a woman in the market.,"IPC 307, IPC 325, IPC 304"
+INC-00328,A person was murdered in broad daylight.,"IPC 379, IPC 324, IPC 392"
+INC-00329,A robbery was carried out at the local bank.,IPC 323
+INC-00330,A robbery was carried out at the local bank.,"IPC 325, IPC 498A"
+INC-00331,The assailant assaulted a woman in the market.,"IPC 302, IPC 392, IPC 420"
+INC-00332,Domestic violence case reported by the wife.,"IPC 324, IPC 304, IPC 379"
+INC-00333,An attempt to murder was thwarted by the police.,"IPC 324, IPC 323"
+INC-00334,A person was grievously injured in a fight.,"IPC 324, IPC 323, IPC 304"
+INC-00335,The victim was attacked with a sharp weapon.,"IPC 325, IPC 304"
+INC-00336,Hurt caused during a heated altercation.,"IPC 323, IPC 324"
+INC-00337,A person was murdered in broad daylight.,"IPC 307, IPC 302"
+INC-00338,A person was grievously injured in a fight.,"IPC 420, IPC 392, IPC 498A"
+INC-00339,A robbery was carried out at the local bank.,IPC 420
+INC-00340,An attempt to murder was thwarted by the police.,IPC 324
+INC-00341,An attempt to murder was thwarted by the police.,"IPC 324, IPC 325, IPC 420"
+INC-00342,A person was murdered in broad daylight.,"IPC 304, IPC 420"
+INC-00343,A car was stolen from the parking lot.,"IPC 379, IPC 498A"
+INC-00344,A person was grievously injured in a fight.,"IPC 379, IPC 498A"
+INC-00345,A robbery was carried out at the local bank.,IPC 354
+INC-00346,A robbery was carried out at the local bank.,"IPC 325, IPC 307, IPC 323"
+INC-00347,An attempt to murder was thwarted by the police.,"IPC 325, IPC 323"
+INC-00348,A person was murdered in broad daylight.,IPC 302
+INC-00349,An attempt to murder was thwarted by the police.,"IPC 325, IPC 498A"
+INC-00350,Hurt caused during a heated altercation.,IPC 392
+INC-00351,A person was grievously injured in a fight.,"IPC 307, IPC 379, IPC 324"
+INC-00352,Domestic violence case reported by the wife.,IPC 302
+INC-00353,Domestic violence case reported by the wife.,IPC 392
+INC-00354,A person was murdered in broad daylight.,"IPC 304, IPC 392"
+INC-00355,An attempt to murder was thwarted by the police.,"IPC 325, IPC 354"
+INC-00356,A robbery was carried out at the local bank.,"IPC 392, IPC 498A, IPC 302"
+INC-00357,A man was caught cheating someone in a business deal.,"IPC 392, IPC 304, IPC 354"
+INC-00358,A man was caught cheating someone in a business deal.,IPC 354
+INC-00359,A person was murdered in broad daylight.,IPC 498A
+INC-00360,An attempt to murder was thwarted by the police.,"IPC 323, IPC 420"
+INC-00361,An attempt to murder was thwarted by the police.,"IPC 392, IPC 379, IPC 325"
+INC-00362,A person was grievously injured in a fight.,"IPC 354, IPC 324, IPC 325"
+INC-00363,The victim was attacked with a sharp weapon.,"IPC 420, IPC 302, IPC 324"
+INC-00364,Hurt caused during a heated altercation.,"IPC 392, IPC 302, IPC 307"
+INC-00365,A person was grievously injured in a fight.,IPC 325
+INC-00366,A person was grievously injured in a fight.,"IPC 379, IPC 307, IPC 354"
+INC-00367,A robbery was carried out at the local bank.,"IPC 323, IPC 324, IPC 498A"
+INC-00368,The victim was attacked with a sharp weapon.,"IPC 325, IPC 302"
+INC-00369,The victim was attacked with a sharp weapon.,"IPC 325, IPC 307, IPC 379"
+INC-00370,A person was murdered in broad daylight.,IPC 420
+INC-00371,Domestic violence case reported by the wife.,IPC 354
+INC-00372,A man was caught cheating someone in a business deal.,"IPC 323, IPC 354"
+INC-00373,An attempt to murder was thwarted by the police.,IPC 323
+INC-00374,A robbery was carried out at the local bank.,"IPC 304, IPC 420, IPC 324"
+INC-00375,A car was stolen from the parking lot.,"IPC 392, IPC 379"
+INC-00376,The victim was attacked with a sharp weapon.,IPC 302
+INC-00377,The victim was attacked with a sharp weapon.,IPC 307
+INC-00378,An attempt to murder was thwarted by the police.,"IPC 323, IPC 420"
+INC-00379,A robbery was carried out at the local bank.,"IPC 392, IPC 323, IPC 498A"
+INC-00380,An attempt to murder was thwarted by the police.,IPC 379
+INC-00381,A man was caught cheating someone in a business deal.,IPC 302
+INC-00382,A man was caught cheating someone in a business deal.,"IPC 354, IPC 498A"
+INC-00383,The assailant assaulted a woman in the market.,"IPC 392, IPC 304"
+INC-00384,The victim was attacked with a sharp weapon.,"IPC 323, IPC 302, IPC 324"
+INC-00385,A car was stolen from the parking lot.,IPC 379
+INC-00386,The victim was attacked with a sharp weapon.,"IPC 323, IPC 302, IPC 392"
+INC-00387,Domestic violence case reported by the wife.,IPC 302
+INC-00388,Domestic violence case reported by the wife.,IPC 420
+INC-00389,An attempt to murder was thwarted by the police.,"IPC 325, IPC 324"
+INC-00390,Hurt caused during a heated altercation.,"IPC 392, IPC 324"
+INC-00391,A car was stolen from the parking lot.,"IPC 392, IPC 420"
+INC-00392,Domestic violence case reported by the wife.,IPC 392
+INC-00393,An attempt to murder was thwarted by the police.,"IPC 392, IPC 354, IPC 379"
+INC-00394,A person was murdered in broad daylight.,IPC 302
+INC-00395,A person was murdered in broad daylight.,"IPC 420, IPC 307"
+INC-00396,A man was caught cheating someone in a business deal.,"IPC 354, IPC 324"
+INC-00397,The assailant assaulted a woman in the market.,"IPC 307, IPC 379, IPC 498A"
+INC-00398,A car was stolen from the parking lot.,IPC 379
+INC-00399,Hurt caused during a heated altercation.,IPC 420
+INC-00400,A man was caught cheating someone in a business deal.,"IPC 324, IPC 304"
+INC-00401,A person was grievously injured in a fight.,IPC 325
+INC-00402,A robbery was carried out at the local bank.,IPC 325
+INC-00403,Hurt caused during a heated altercation.,IPC 420
+INC-00404,A person was murdered in broad daylight.,"IPC 302, IPC 498A, IPC 307"
+INC-00405,Domestic violence case reported by the wife.,IPC 324
+INC-00406,A person was grievously injured in a fight.,"IPC 302, IPC 354, IPC 379"
+INC-00407,A man was caught cheating someone in a business deal.,"IPC 304, IPC 302"
+INC-00408,The victim was attacked with a sharp weapon.,IPC 324
+INC-00409,Domestic violence case reported by the wife.,"IPC 325, IPC 379"
+INC-00410,Hurt caused during a heated altercation.,"IPC 420, IPC 302"
+INC-00411,A robbery was carried out at the local bank.,"IPC 498A, IPC 325"
+INC-00412,The victim was attacked with a sharp weapon.,"IPC 325, IPC 324"
+INC-00413,A car was stolen from the parking lot.,"IPC 307, IPC 302, IPC 323"
+INC-00414,The victim was attacked with a sharp weapon.,"IPC 324, IPC 307, IPC 302"
+INC-00415,A car was stolen from the parking lot.,"IPC 379, IPC 302"
+INC-00416,The assailant assaulted a woman in the market.,"IPC 325, IPC 379, IPC 420"
+INC-00417,Domestic violence case reported by the wife.,"IPC 498A, IPC 324"
+INC-00418,Hurt caused during a heated altercation.,IPC 392
+INC-00419,The assailant assaulted a woman in the market.,"IPC 307, IPC 325"
+INC-00420,An attempt to murder was thwarted by the police.,IPC 304
+INC-00421,A man was caught cheating someone in a business deal.,IPC 302
+INC-00422,A person was murdered in broad daylight.,"IPC 420, IPC 392"
+INC-00423,Hurt caused during a heated altercation.,"IPC 392, IPC 307"
+INC-00424,The victim was attacked with a sharp weapon.,"IPC 323, IPC 379, IPC 304"
+INC-00425,Domestic violence case reported by the wife.,IPC 420
+INC-00426,Hurt caused during a heated altercation.,"IPC 498A, IPC 379, IPC 307"
+INC-00427,A robbery was carried out at the local bank.,"IPC 392, IPC 324, IPC 325"
+INC-00428,A robbery was carried out at the local bank.,IPC 304
+INC-00429,The victim was attacked with a sharp weapon.,IPC 379
+INC-00430,A man was caught cheating someone in a business deal.,IPC 307
+INC-00431,Hurt caused during a heated altercation.,IPC 325
+INC-00432,A robbery was carried out at the local bank.,"IPC 304, IPC 354"
+INC-00433,An attempt to murder was thwarted by the police.,"IPC 307, IPC 302"
+INC-00434,The victim was attacked with a sharp weapon.,IPC 323
+INC-00435,A man was caught cheating someone in a business deal.,"IPC 324, IPC 379"
+INC-00436,Domestic violence case reported by the wife.,"IPC 420, IPC 324"
+INC-00437,A person was murdered in broad daylight.,"IPC 304, IPC 392, IPC 324"
+INC-00438,The assailant assaulted a woman in the market.,"IPC 324, IPC 302, IPC 304"
+INC-00439,The assailant assaulted a woman in the market.,IPC 354
+INC-00440,A person was murdered in broad daylight.,"IPC 379, IPC 324, IPC 325"
+INC-00441,A robbery was carried out at the local bank.,IPC 420
+INC-00442,The assailant assaulted a woman in the market.,IPC 354
+INC-00443,A robbery was carried out at the local bank.,IPC 420
+INC-00444,A car was stolen from the parking lot.,IPC 498A
+INC-00445,The assailant assaulted a woman in the market.,"IPC 325, IPC 354"
+INC-00446,A person was grievously injured in a fight.,"IPC 323, IPC 304, IPC 307"
+INC-00447,The assailant assaulted a woman in the market.,"IPC 323, IPC 304, IPC 354"
+INC-00448,Hurt caused during a heated altercation.,"IPC 420, IPC 324"
+INC-00449,A car was stolen from the parking lot.,IPC 498A
+INC-00450,Hurt caused during a heated altercation.,IPC 324
+INC-00451,A car was stolen from the parking lot.,"IPC 323, IPC 304"
+INC-00452,A car was stolen from the parking lot.,"IPC 392, IPC 302, IPC 354"
+INC-00453,The victim was attacked with a sharp weapon.,"IPC 323, IPC 304"
+INC-00454,An attempt to murder was thwarted by the police.,"IPC 307, IPC 302"
+INC-00455,Domestic violence case reported by the wife.,"IPC 354, IPC 420, IPC 307"
+INC-00456,Hurt caused during a heated altercation.,"IPC 325, IPC 324, IPC 302"
+INC-00457,Domestic violence case reported by the wife.,IPC 307
+INC-00458,A man was caught cheating someone in a business deal.,IPC 392
+INC-00459,Hurt caused during a heated altercation.,"IPC 325, IPC 354"
+INC-00460,An attempt to murder was thwarted by the police.,"IPC 302, IPC 420"
+INC-00461,The assailant assaulted a woman in the market.,IPC 498A
+INC-00462,The victim was attacked with a sharp weapon.,"IPC 302, IPC 323"
+INC-00463,Hurt caused during a heated altercation.,"IPC 307, IPC 379, IPC 302"
+INC-00464,A man was caught cheating someone in a business deal.,IPC 302
+INC-00465,A man was caught cheating someone in a business deal.,"IPC 420, IPC 354"
+INC-00466,Domestic violence case reported by the wife.,"IPC 302, IPC 420"
+INC-00467,A man was caught cheating someone in a business deal.,"IPC 323, IPC 307, IPC 304"
+INC-00468,A man was caught cheating someone in a business deal.,"IPC 379, IPC 420, IPC 324"
+INC-00469,Hurt caused during a heated altercation.,"IPC 324, IPC 420, IPC 323"
+INC-00470,Hurt caused during a heated altercation.,"IPC 498A, IPC 392, IPC 307"
+INC-00471,A robbery was carried out at the local bank.,"IPC 379, IPC 498A"
+INC-00472,An attempt to murder was thwarted by the police.,IPC 498A
+INC-00473,A robbery was carried out at the local bank.,"IPC 304, IPC 498A"
+INC-00474,A person was murdered in broad daylight.,IPC 420
+INC-00475,Domestic violence case reported by the wife.,"IPC 307, IPC 323"
+INC-00476,A person was murdered in broad daylight.,"IPC 325, IPC 323"
+INC-00477,Domestic violence case reported by the wife.,"IPC 379, IPC 302"
+INC-00478,Domestic violence case reported by the wife.,"IPC 324, IPC 302, IPC 307"
+INC-00479,A person was grievously injured in a fight.,"IPC 325, IPC 324"
+INC-00480,A person was grievously injured in a fight.,IPC 420
+INC-00481,Hurt caused during a heated altercation.,"IPC 307, IPC 354, IPC 302"
+INC-00482,Domestic violence case reported by the wife.,"IPC 307, IPC 323, IPC 354"
+INC-00483,The assailant assaulted a woman in the market.,"IPC 420, IPC 323, IPC 392"
+INC-00484,A car was stolen from the parking lot.,IPC 392
+INC-00485,Hurt caused during a heated altercation.,IPC 325
+INC-00486,The assailant assaulted a woman in the market.,"IPC 304, IPC 498A"
+INC-00487,Hurt caused during a heated altercation.,"IPC 498A, IPC 379"
+INC-00488,A person was grievously injured in a fight.,IPC 420
+INC-00489,A man was caught cheating someone in a business deal.,"IPC 304, IPC 498A, IPC 325"
+INC-00490,The victim was attacked with a sharp weapon.,IPC 354
+INC-00491,Domestic violence case reported by the wife.,"IPC 302, IPC 324"
+INC-00492,Hurt caused during a heated altercation.,"IPC 379, IPC 323"
+INC-00493,The victim was attacked with a sharp weapon.,IPC 323
+INC-00494,A person was grievously injured in a fight.,"IPC 304, IPC 325"
+INC-00495,A man was caught cheating someone in a business deal.,IPC 379
+INC-00496,A person was grievously injured in a fight.,"IPC 379, IPC 304"
+INC-00497,The assailant assaulted a woman in the market.,"IPC 304, IPC 498A"
+INC-00498,A man was caught cheating someone in a business deal.,"IPC 420, IPC 354"
+INC-00499,A car was stolen from the parking lot.,"IPC 354, IPC 324, IPC 323"
+INC-00500,The victim was attacked with a sharp weapon.,"IPC 324, IPC 354"
+INC-00501,Domestic violence case reported by the wife.,"IPC 392, IPC 307"
+INC-00502,The victim was attacked with a sharp weapon.,IPC 325
+INC-00503,The victim was attacked with a sharp weapon.,"IPC 354, IPC 323"
+INC-00504,A car was stolen from the parking lot.,IPC 307
+INC-00505,The victim was attacked with a sharp weapon.,IPC 325
+INC-00506,The victim was attacked with a sharp weapon.,IPC 323
+INC-00507,An attempt to murder was thwarted by the police.,"IPC 302, IPC 304, IPC 392"
+INC-00508,A man was caught cheating someone in a business deal.,"IPC 498A, IPC 325, IPC 323"
+INC-00509,A person was grievously injured in a fight.,"IPC 304, IPC 307, IPC 302"
+INC-00510,Hurt caused during a heated altercation.,IPC 498A
+INC-00511,Hurt caused during a heated altercation.,"IPC 379, IPC 307, IPC 354"
+INC-00512,A person was murdered in broad daylight.,"IPC 379, IPC 498A, IPC 302"
+INC-00513,A man was caught cheating someone in a business deal.,IPC 307
+INC-00514,The victim was attacked with a sharp weapon.,"IPC 325, IPC 420"
+INC-00515,Domestic violence case reported by the wife.,IPC 302
+INC-00516,The assailant assaulted a woman in the market.,"IPC 354, IPC 392"
+INC-00517,A car was stolen from the parking lot.,"IPC 307, IPC 498A"
+INC-00518,The assailant assaulted a woman in the market.,"IPC 420, IPC 302"
+INC-00519,A person was murdered in broad daylight.,IPC 302
+INC-00520,A robbery was carried out at the local bank.,"IPC 354, IPC 324, IPC 498A"
+INC-00521,A person was murdered in broad daylight.,IPC 392
+INC-00522,The assailant assaulted a woman in the market.,"IPC 304, IPC 354, IPC 392"
+INC-00523,A robbery was carried out at the local bank.,IPC 304
+INC-00524,A car was stolen from the parking lot.,"IPC 324, IPC 354, IPC 379"
+INC-00525,A person was grievously injured in a fight.,IPC 304
+INC-00526,A robbery was carried out at the local bank.,"IPC 325, IPC 498A"
+INC-00527,The assailant assaulted a woman in the market.,IPC 324
+INC-00528,A person was murdered in broad daylight.,"IPC 379, IPC 354, IPC 324"
+INC-00529,A car was stolen from the parking lot.,"IPC 302, IPC 379"
+INC-00530,A person was murdered in broad daylight.,IPC 420
+INC-00531,Hurt caused during a heated altercation.,"IPC 323, IPC 304, IPC 302"
+INC-00532,A car was stolen from the parking lot.,IPC 307
+INC-00533,Hurt caused during a heated altercation.,IPC 325
+INC-00534,Domestic violence case reported by the wife.,"IPC 392, IPC 324, IPC 379"
+INC-00535,Hurt caused during a heated altercation.,IPC 307
+INC-00536,A person was murdered in broad daylight.,"IPC 302, IPC 307, IPC 325"
+INC-00537,Domestic violence case reported by the wife.,"IPC 420, IPC 307"
+INC-00538,Domestic violence case reported by the wife.,"IPC 323, IPC 307"
+INC-00539,An attempt to murder was thwarted by the police.,"IPC 392, IPC 379"
+INC-00540,An attempt to murder was thwarted by the police.,IPC 354
+INC-00541,The assailant assaulted a woman in the market.,"IPC 392, IPC 323, IPC 498A"
+INC-00542,The assailant assaulted a woman in the market.,"IPC 323, IPC 354, IPC 307"
+INC-00543,Hurt caused during a heated altercation.,"IPC 302, IPC 325, IPC 379"
+INC-00544,Domestic violence case reported by the wife.,"IPC 325, IPC 304, IPC 420"
+INC-00545,An attempt to murder was thwarted by the police.,"IPC 354, IPC 304, IPC 302"
+INC-00546,A person was murdered in broad daylight.,"IPC 379, IPC 420"
+INC-00547,An attempt to murder was thwarted by the police.,IPC 307
+INC-00548,The assailant assaulted a woman in the market.,IPC 354
+INC-00549,Hurt caused during a heated altercation.,"IPC 324, IPC 307"
+INC-00550,A person was grievously injured in a fight.,IPC 304
+INC-00551,The assailant assaulted a woman in the market.,IPC 354
+INC-00552,A person was murdered in broad daylight.,"IPC 307, IPC 304"
+INC-00553,A car was stolen from the parking lot.,"IPC 307, IPC 325"
+INC-00554,Domestic violence case reported by the wife.,IPC 498A
+INC-00555,An attempt to murder was thwarted by the police.,"IPC 354, IPC 498A"
+INC-00556,The victim was attacked with a sharp weapon.,"IPC 304, IPC 420"
+INC-00557,The victim was attacked with a sharp weapon.,"IPC 304, IPC 354, IPC 498A"
+INC-00558,The victim was attacked with a sharp weapon.,IPC 323
+INC-00559,Hurt caused during a heated altercation.,"IPC 304, IPC 324"
+INC-00560,A car was stolen from the parking lot.,IPC 302
+INC-00561,A car was stolen from the parking lot.,"IPC 302, IPC 498A, IPC 325"
+INC-00562,A car was stolen from the parking lot.,"IPC 302, IPC 420"
+INC-00563,A person was grievously injured in a fight.,IPC 304
+INC-00564,A person was murdered in broad daylight.,"IPC 392, IPC 325, IPC 307"
+INC-00565,A man was caught cheating someone in a business deal.,IPC 354
+INC-00566,Domestic violence case reported by the wife.,"IPC 324, IPC 354"
+INC-00567,An attempt to murder was thwarted by the police.,"IPC 420, IPC 324, IPC 323"
+INC-00568,The assailant assaulted a woman in the market.,"IPC 379, IPC 392, IPC 323"
+INC-00569,Domestic violence case reported by the wife.,"IPC 324, IPC 302, IPC 354"
+INC-00570,A robbery was carried out at the local bank.,IPC 420
+INC-00571,Hurt caused during a heated altercation.,"IPC 307, IPC 323, IPC 379"
+INC-00572,A robbery was carried out at the local bank.,IPC 325
+INC-00573,Hurt caused during a heated altercation.,IPC 325
+INC-00574,Domestic violence case reported by the wife.,"IPC 325, IPC 392"
+INC-00575,A car was stolen from the parking lot.,"IPC 354, IPC 302"
+INC-00576,A robbery was carried out at the local bank.,"IPC 498A, IPC 304, IPC 323"
+INC-00577,A robbery was carried out at the local bank.,"IPC 379, IPC 498A"
+INC-00578,A person was murdered in broad daylight.,"IPC 354, IPC 323"
+INC-00579,A car was stolen from the parking lot.,"IPC 354, IPC 420, IPC 307"
+INC-00580,A person was murdered in broad daylight.,IPC 307
+INC-00581,The assailant assaulted a woman in the market.,IPC 307
+INC-00582,A man was caught cheating someone in a business deal.,IPC 420
+INC-00583,A robbery was carried out at the local bank.,IPC 302
+INC-00584,Domestic violence case reported by the wife.,"IPC 323, IPC 498A, IPC 392"
+INC-00585,A robbery was carried out at the local bank.,"IPC 325, IPC 304, IPC 354"
+INC-00586,An attempt to murder was thwarted by the police.,"IPC 324, IPC 379, IPC 392"
+INC-00587,A robbery was carried out at the local bank.,"IPC 325, IPC 323"
+INC-00588,Domestic violence case reported by the wife.,"IPC 324, IPC 325, IPC 420"
+INC-00589,Domestic violence case reported by the wife.,IPC 323
+INC-00590,Hurt caused during a heated altercation.,IPC 324
+INC-00591,The victim was attacked with a sharp weapon.,"IPC 392, IPC 302"
+INC-00592,Hurt caused during a heated altercation.,IPC 325
+INC-00593,A man was caught cheating someone in a business deal.,IPC 498A
+INC-00594,A robbery was carried out at the local bank.,"IPC 498A, IPC 379, IPC 307"
+INC-00595,A person was murdered in broad daylight.,"IPC 302, IPC 379, IPC 324"
+INC-00596,A person was murdered in broad daylight.,IPC 325
+INC-00597,A man was caught cheating someone in a business deal.,"IPC 307, IPC 304, IPC 379"
+INC-00598,An attempt to murder was thwarted by the police.,"IPC 354, IPC 379"
+INC-00599,A man was caught cheating someone in a business deal.,"IPC 307, IPC 304, IPC 354"
+INC-00600,A person was grievously injured in a fight.,IPC 302
+INC-00601,A car was stolen from the parking lot.,"IPC 325, IPC 420"
+INC-00602,An attempt to murder was thwarted by the police.,"IPC 325, IPC 354, IPC 307"
+INC-00603,Hurt caused during a heated altercation.,"IPC 354, IPC 323, IPC 420"
+INC-00604,An attempt to murder was thwarted by the police.,"IPC 302, IPC 379, IPC 304"
+INC-00605,A person was murdered in broad daylight.,"IPC 304, IPC 420"
+INC-00606,The victim was attacked with a sharp weapon.,"IPC 324, IPC 420"
+INC-00607,A person was murdered in broad daylight.,"IPC 392, IPC 307"
+INC-00608,A robbery was carried out at the local bank.,"IPC 498A, IPC 420"
+INC-00609,An attempt to murder was thwarted by the police.,"IPC 354, IPC 323, IPC 498A"
+INC-00610,The victim was attacked with a sharp weapon.,IPC 324
+INC-00611,Domestic violence case reported by the wife.,"IPC 498A, IPC 324"
+INC-00612,A person was murdered in broad daylight.,IPC 420
+INC-00613,A robbery was carried out at the local bank.,"IPC 307, IPC 325, IPC 324"
+INC-00614,A person was grievously injured in a fight.,"IPC 325, IPC 354"
+INC-00615,Domestic violence case reported by the wife.,"IPC 354, IPC 420, IPC 324"
+INC-00616,A robbery was carried out at the local bank.,IPC 392
+INC-00617,A man was caught cheating someone in a business deal.,"IPC 325, IPC 379, IPC 498A"
+INC-00618,A man was caught cheating someone in a business deal.,"IPC 307, IPC 354, IPC 498A"
+INC-00619,The victim was attacked with a sharp weapon.,"IPC 379, IPC 392, IPC 304"
+INC-00620,A man was caught cheating someone in a business deal.,"IPC 420, IPC 325, IPC 354"
+INC-00621,An attempt to murder was thwarted by the police.,"IPC 307, IPC 392, IPC 354"
+INC-00622,A car was stolen from the parking lot.,"IPC 324, IPC 498A, IPC 307"
+INC-00623,A person was murdered in broad daylight.,"IPC 498A, IPC 392, IPC 379"
+INC-00624,A person was murdered in broad daylight.,IPC 392
+INC-00625,The assailant assaulted a woman in the market.,IPC 325
+INC-00626,An attempt to murder was thwarted by the police.,"IPC 324, IPC 302, IPC 325"
+INC-00627,Hurt caused during a heated altercation.,"IPC 498A, IPC 379"
+INC-00628,A person was grievously injured in a fight.,"IPC 354, IPC 420"
+INC-00629,An attempt to murder was thwarted by the police.,"IPC 323, IPC 420, IPC 354"
+INC-00630,Domestic violence case reported by the wife.,"IPC 392, IPC 304, IPC 323"
+INC-00631,An attempt to murder was thwarted by the police.,"IPC 307, IPC 304, IPC 323"
+INC-00632,An attempt to murder was thwarted by the police.,"IPC 325, IPC 379"
+INC-00633,A robbery was carried out at the local bank.,IPC 354
+INC-00634,Hurt caused during a heated altercation.,"IPC 325, IPC 354, IPC 420"
+INC-00635,Hurt caused during a heated altercation.,IPC 325
+INC-00636,The victim was attacked with a sharp weapon.,IPC 323
+INC-00637,A man was caught cheating someone in a business deal.,IPC 302
+INC-00638,A car was stolen from the parking lot.,IPC 324
+INC-00639,A man was caught cheating someone in a business deal.,"IPC 323, IPC 304"
+INC-00640,A robbery was carried out at the local bank.,IPC 324
+INC-00641,A car was stolen from the parking lot.,IPC 325
+INC-00642,A person was murdered in broad daylight.,IPC 420
+INC-00643,An attempt to murder was thwarted by the police.,"IPC 324, IPC 323"
+INC-00644,Domestic violence case reported by the wife.,"IPC 323, IPC 420, IPC 307"
+INC-00645,A person was murdered in broad daylight.,"IPC 392, IPC 302, IPC 498A"
+INC-00646,A robbery was carried out at the local bank.,"IPC 302, IPC 379"
+INC-00647,Domestic violence case reported by the wife.,"IPC 379, IPC 304, IPC 302"
+INC-00648,Domestic violence case reported by the wife.,"IPC 325, IPC 304, IPC 354"
+INC-00649,A person was murdered in broad daylight.,"IPC 302, IPC 420"
+INC-00650,Hurt caused during a heated altercation.,IPC 420
+INC-00651,A car was stolen from the parking lot.,"IPC 304, IPC 302"
+INC-00652,A person was murdered in broad daylight.,IPC 304
+INC-00653,An attempt to murder was thwarted by the police.,"IPC 307, IPC 324"
+INC-00654,Hurt caused during a heated altercation.,"IPC 498A, IPC 325, IPC 354"
+INC-00655,A person was grievously injured in a fight.,"IPC 323, IPC 302, IPC 354"
+INC-00656,The victim was attacked with a sharp weapon.,"IPC 302, IPC 323"
+INC-00657,A car was stolen from the parking lot.,"IPC 304, IPC 354"
+INC-00658,A robbery was carried out at the local bank.,IPC 324
+INC-00659,The victim was attacked with a sharp weapon.,"IPC 307, IPC 324"
+INC-00660,An attempt to murder was thwarted by the police.,IPC 379
+INC-00661,The victim was attacked with a sharp weapon.,IPC 323
+INC-00662,The victim was attacked with a sharp weapon.,"IPC 325, IPC 392, IPC 307"
+INC-00663,An attempt to murder was thwarted by the police.,"IPC 498A, IPC 307, IPC 302"
+INC-00664,A person was murdered in broad daylight.,IPC 325
+INC-00665,An attempt to murder was thwarted by the police.,"IPC 379, IPC 304"
+INC-00666,A person was murdered in broad daylight.,"IPC 323, IPC 307"
+INC-00667,A person was murdered in broad daylight.,"IPC 379, IPC 304"
+INC-00668,A person was grievously injured in a fight.,IPC 392
+INC-00669,A robbery was carried out at the local bank.,"IPC 302, IPC 420, IPC 325"
+INC-00670,A person was grievously injured in a fight.,IPC 354
+INC-00671,The victim was attacked with a sharp weapon.,"IPC 323, IPC 325"
+INC-00672,A person was murdered in broad daylight.,"IPC 420, IPC 323"
+INC-00673,A car was stolen from the parking lot.,"IPC 323, IPC 304, IPC 324"
+INC-00674,The assailant assaulted a woman in the market.,"IPC 307, IPC 379"
+INC-00675,A robbery was carried out at the local bank.,IPC 498A
+INC-00676,A car was stolen from the parking lot.,IPC 354
+INC-00677,A robbery was carried out at the local bank.,IPC 304
+INC-00678,The victim was attacked with a sharp weapon.,"IPC 302, IPC 307, IPC 420"
+INC-00679,A man was caught cheating someone in a business deal.,IPC 325
+INC-00680,A man was caught cheating someone in a business deal.,"IPC 420, IPC 324, IPC 379"
+INC-00681,Hurt caused during a heated altercation.,"IPC 379, IPC 498A, IPC 392"
+INC-00682,The victim was attacked with a sharp weapon.,"IPC 307, IPC 324"
+INC-00683,The assailant assaulted a woman in the market.,IPC 324
+INC-00684,A man was caught cheating someone in a business deal.,"IPC 392, IPC 354"
+INC-00685,A man was caught cheating someone in a business deal.,IPC 302
+INC-00686,Domestic violence case reported by the wife.,"IPC 354, IPC 420, IPC 302"
+INC-00687,A man was caught cheating someone in a business deal.,"IPC 379, IPC 323"
+INC-00688,Domestic violence case reported by the wife.,IPC 392
+INC-00689,Domestic violence case reported by the wife.,"IPC 354, IPC 324, IPC 302"
+INC-00690,A man was caught cheating someone in a business deal.,"IPC 302, IPC 304, IPC 498A"
+INC-00691,A robbery was carried out at the local bank.,"IPC 325, IPC 379"
+INC-00692,An attempt to murder was thwarted by the police.,IPC 325
+INC-00693,A robbery was carried out at the local bank.,"IPC 420, IPC 302, IPC 324"
+INC-00694,Hurt caused during a heated altercation.,"IPC 304, IPC 420, IPC 302"
+INC-00695,A robbery was carried out at the local bank.,IPC 420
+INC-00696,A person was murdered in broad daylight.,"IPC 307, IPC 354"
+INC-00697,A robbery was carried out at the local bank.,"IPC 304, IPC 307"
+INC-00698,Hurt caused during a heated altercation.,IPC 354
+INC-00699,A robbery was carried out at the local bank.,IPC 392
+INC-00700,A person was murdered in broad daylight.,"IPC 498A, IPC 325, IPC 302"
+INC-00701,Domestic violence case reported by the wife.,"IPC 420, IPC 324, IPC 325"
+INC-00702,Domestic violence case reported by the wife.,"IPC 392, IPC 498A"
+INC-00703,A man was caught cheating someone in a business deal.,"IPC 304, IPC 324"
+INC-00704,A robbery was carried out at the local bank.,"IPC 323, IPC 304"
+INC-00705,A man was caught cheating someone in a business deal.,"IPC 420, IPC 304"
+INC-00706,An attempt to murder was thwarted by the police.,IPC 420
+INC-00707,The victim was attacked with a sharp weapon.,"IPC 392, IPC 420, IPC 325"
+INC-00708,A person was murdered in broad daylight.,IPC 325
+INC-00709,A man was caught cheating someone in a business deal.,"IPC 498A, IPC 325"
+INC-00710,The victim was attacked with a sharp weapon.,"IPC 325, IPC 307, IPC 354"
+INC-00711,An attempt to murder was thwarted by the police.,"IPC 302, IPC 498A, IPC 325"
+INC-00712,A man was caught cheating someone in a business deal.,IPC 420
+INC-00713,A man was caught cheating someone in a business deal.,IPC 302
+INC-00714,A person was grievously injured in a fight.,"IPC 323, IPC 304, IPC 354"
+INC-00715,A man was caught cheating someone in a business deal.,IPC 323
+INC-00716,Hurt caused during a heated altercation.,"IPC 325, IPC 304"
+INC-00717,An attempt to murder was thwarted by the police.,IPC 354
+INC-00718,A man was caught cheating someone in a business deal.,IPC 392
+INC-00719,Hurt caused during a heated altercation.,IPC 354
+INC-00720,An attempt to murder was thwarted by the police.,IPC 307
+INC-00721,Domestic violence case reported by the wife.,"IPC 304, IPC 392"
+INC-00722,The assailant assaulted a woman in the market.,IPC 420
+INC-00723,The assailant assaulted a woman in the market.,"IPC 392, IPC 325, IPC 323"
+INC-00724,The victim was attacked with a sharp weapon.,"IPC 302, IPC 324"
+INC-00725,Domestic violence case reported by the wife.,IPC 307
+INC-00726,Hurt caused during a heated altercation.,"IPC 392, IPC 420, IPC 302"
+INC-00727,The assailant assaulted a woman in the market.,IPC 302
+INC-00728,Domestic violence case reported by the wife.,"IPC 324, IPC 323"
+INC-00729,Hurt caused during a heated altercation.,"IPC 392, IPC 302, IPC 325"
+INC-00730,The assailant assaulted a woman in the market.,"IPC 324, IPC 323, IPC 304"
+INC-00731,Domestic violence case reported by the wife.,"IPC 420, IPC 325"
+INC-00732,Domestic violence case reported by the wife.,"IPC 498A, IPC 392"
+INC-00733,A person was grievously injured in a fight.,"IPC 307, IPC 304, IPC 325"
+INC-00734,Domestic violence case reported by the wife.,"IPC 420, IPC 325, IPC 379"
+INC-00735,A person was murdered in broad daylight.,"IPC 379, IPC 354, IPC 420"
+INC-00736,A car was stolen from the parking lot.,"IPC 354, IPC 307, IPC 420"
+INC-00737,A car was stolen from the parking lot.,"IPC 498A, IPC 324, IPC 379"
+INC-00738,An attempt to murder was thwarted by the police.,"IPC 325, IPC 420"
+INC-00739,A car was stolen from the parking lot.,"IPC 304, IPC 307"
+INC-00740,A man was caught cheating someone in a business deal.,"IPC 307, IPC 304"
+INC-00741,An attempt to murder was thwarted by the police.,"IPC 307, IPC 379"
+INC-00742,Domestic violence case reported by the wife.,"IPC 304, IPC 324"
+INC-00743,The assailant assaulted a woman in the market.,"IPC 304, IPC 324"
+INC-00744,A car was stolen from the parking lot.,IPC 302
+INC-00745,A car was stolen from the parking lot.,IPC 304
+INC-00746,A man was caught cheating someone in a business deal.,"IPC 304, IPC 325"
+INC-00747,A man was caught cheating someone in a business deal.,"IPC 304, IPC 307"
+INC-00748,Hurt caused during a heated altercation.,"IPC 324, IPC 302"
+INC-00749,A person was grievously injured in a fight.,IPC 323
+INC-00750,The victim was attacked with a sharp weapon.,"IPC 325, IPC 379, IPC 498A"
+INC-00751,A man was caught cheating someone in a business deal.,IPC 307
+INC-00752,A robbery was carried out at the local bank.,"IPC 325, IPC 324"
+INC-00753,A person was murdered in broad daylight.,"IPC 307, IPC 379, IPC 324"
+INC-00754,A person was grievously injured in a fight.,"IPC 324, IPC 323, IPC 392"
+INC-00755,Hurt caused during a heated altercation.,IPC 323
+INC-00756,A person was grievously injured in a fight.,"IPC 498A, IPC 325, IPC 323"
+INC-00757,Hurt caused during a heated altercation.,"IPC 323, IPC 379"
+INC-00758,A car was stolen from the parking lot.,"IPC 323, IPC 354"
+INC-00759,The victim was attacked with a sharp weapon.,"IPC 379, IPC 323"
+INC-00760,A robbery was carried out at the local bank.,"IPC 323, IPC 324, IPC 498A"
+INC-00761,The assailant assaulted a woman in the market.,"IPC 307, IPC 304, IPC 420"
+INC-00762,An attempt to murder was thwarted by the police.,IPC 379
+INC-00763,A robbery was carried out at the local bank.,IPC 307
+INC-00764,A person was grievously injured in a fight.,"IPC 354, IPC 498A, IPC 379"
+INC-00765,The victim was attacked with a sharp weapon.,IPC 324
+INC-00766,The victim was attacked with a sharp weapon.,"IPC 325, IPC 420"
+INC-00767,An attempt to murder was thwarted by the police.,"IPC 392, IPC 325"
+INC-00768,A person was grievously injured in a fight.,IPC 324
+INC-00769,An attempt to murder was thwarted by the police.,IPC 324
+INC-00770,A person was grievously injured in a fight.,"IPC 354, IPC 304, IPC 498A"
+INC-00771,An attempt to murder was thwarted by the police.,"IPC 304, IPC 392, IPC 354"
+INC-00772,A robbery was carried out at the local bank.,"IPC 307, IPC 302"
+INC-00773,Hurt caused during a heated altercation.,"IPC 307, IPC 323, IPC 354"
+INC-00774,Domestic violence case reported by the wife.,"IPC 323, IPC 379"
+INC-00775,A person was grievously injured in a fight.,IPC 379
+INC-00776,An attempt to murder was thwarted by the police.,IPC 304
+INC-00777,The assailant assaulted a woman in the market.,IPC 304
+INC-00778,A person was murdered in broad daylight.,"IPC 304, IPC 392, IPC 498A"
+INC-00779,An attempt to murder was thwarted by the police.,"IPC 354, IPC 392, IPC 307"
+INC-00780,A robbery was carried out at the local bank.,"IPC 498A, IPC 354, IPC 323"
+INC-00781,A robbery was carried out at the local bank.,IPC 325
+INC-00782,A robbery was carried out at the local bank.,"IPC 379, IPC 498A"
+INC-00783,A person was murdered in broad daylight.,"IPC 392, IPC 304, IPC 498A"
+INC-00784,Hurt caused during a heated altercation.,IPC 325
+INC-00785,A robbery was carried out at the local bank.,"IPC 379, IPC 354, IPC 324"
+INC-00786,A person was grievously injured in a fight.,IPC 323
+INC-00787,A car was stolen from the parking lot.,"IPC 324, IPC 307"
+INC-00788,Domestic violence case reported by the wife.,"IPC 307, IPC 324"
+INC-00789,A person was grievously injured in a fight.,"IPC 307, IPC 304"
+INC-00790,A person was grievously injured in a fight.,IPC 498A
+INC-00791,A robbery was carried out at the local bank.,"IPC 392, IPC 304, IPC 324"
+INC-00792,A robbery was carried out at the local bank.,IPC 324
+INC-00793,A man was caught cheating someone in a business deal.,IPC 304
+INC-00794,Domestic violence case reported by the wife.,"IPC 302, IPC 498A"
+INC-00795,A robbery was carried out at the local bank.,"IPC 498A, IPC 379"
+INC-00796,A person was grievously injured in a fight.,IPC 304
+INC-00797,A man was caught cheating someone in a business deal.,"IPC 324, IPC 392, IPC 498A"
+INC-00798,A person was murdered in broad daylight.,IPC 304
+INC-00799,A person was grievously injured in a fight.,"IPC 324, IPC 498A, IPC 420"
+INC-00800,An attempt to murder was thwarted by the police.,"IPC 392, IPC 307"
+INC-00801,The victim was attacked with a sharp weapon.,"IPC 324, IPC 354"
+INC-00802,The victim was attacked with a sharp weapon.,IPC 302
+INC-00803,The assailant assaulted a woman in the market.,"IPC 302, IPC 304"
+INC-00804,A person was grievously injured in a fight.,IPC 325
+INC-00805,A robbery was carried out at the local bank.,IPC 420
+INC-00806,An attempt to murder was thwarted by the police.,IPC 324
+INC-00807,The victim was attacked with a sharp weapon.,IPC 325
+INC-00808,A man was caught cheating someone in a business deal.,"IPC 354, IPC 498A, IPC 323"
+INC-00809,The assailant assaulted a woman in the market.,IPC 392
+INC-00810,A person was murdered in broad daylight.,"IPC 379, IPC 304"
+INC-00811,A person was murdered in broad daylight.,"IPC 498A, IPC 304, IPC 325"
+INC-00812,The victim was attacked with a sharp weapon.,"IPC 324, IPC 379, IPC 323"
+INC-00813,Hurt caused during a heated altercation.,IPC 323
+INC-00814,The victim was attacked with a sharp weapon.,IPC 354
+INC-00815,A person was grievously injured in a fight.,IPC 392
+INC-00816,Hurt caused during a heated altercation.,IPC 354
+INC-00817,A person was murdered in broad daylight.,"IPC 323, IPC 379, IPC 420"
+INC-00818,An attempt to murder was thwarted by the police.,IPC 324
+INC-00819,A person was grievously injured in a fight.,"IPC 324, IPC 392, IPC 325"
+INC-00820,The assailant assaulted a woman in the market.,"IPC 302, IPC 420, IPC 324"
+INC-00821,A robbery was carried out at the local bank.,"IPC 324, IPC 354, IPC 379"
+INC-00822,A robbery was carried out at the local bank.,"IPC 420, IPC 379"
+INC-00823,A man was caught cheating someone in a business deal.,"IPC 302, IPC 379, IPC 420"
+INC-00824,A man was caught cheating someone in a business deal.,IPC 304
+INC-00825,A person was murdered in broad daylight.,"IPC 324, IPC 307"
+INC-00826,A car was stolen from the parking lot.,"IPC 354, IPC 379, IPC 420"
+INC-00827,Hurt caused during a heated altercation.,IPC 379
+INC-00828,The victim was attacked with a sharp weapon.,"IPC 379, IPC 354, IPC 307"
+INC-00829,Domestic violence case reported by the wife.,"IPC 307, IPC 304"
+INC-00830,The assailant assaulted a woman in the market.,"IPC 302, IPC 323, IPC 324"
+INC-00831,A person was grievously injured in a fight.,"IPC 325, IPC 354"
+INC-00832,Hurt caused during a heated altercation.,"IPC 302, IPC 420, IPC 498A"
+INC-00833,A car was stolen from the parking lot.,"IPC 498A, IPC 379, IPC 420"
+INC-00834,A robbery was carried out at the local bank.,IPC 392
+INC-00835,A person was murdered in broad daylight.,"IPC 354, IPC 379, IPC 302"
+INC-00836,A person was murdered in broad daylight.,IPC 307
+INC-00837,An attempt to murder was thwarted by the police.,IPC 420
+INC-00838,The assailant assaulted a woman in the market.,IPC 392
+INC-00839,A person was grievously injured in a fight.,"IPC 304, IPC 379, IPC 307"
+INC-00840,A person was murdered in broad daylight.,IPC 324
+INC-00841,An attempt to murder was thwarted by the police.,"IPC 304, IPC 379"
+INC-00842,An attempt to murder was thwarted by the police.,"IPC 325, IPC 379"
+INC-00843,The assailant assaulted a woman in the market.,"IPC 304, IPC 325, IPC 392"
+INC-00844,A robbery was carried out at the local bank.,IPC 379
+INC-00845,A person was grievously injured in a fight.,IPC 304
+INC-00846,A robbery was carried out at the local bank.,IPC 354
+INC-00847,The assailant assaulted a woman in the market.,IPC 323
+INC-00848,A car was stolen from the parking lot.,"IPC 302, IPC 420, IPC 379"
+INC-00849,A person was grievously injured in a fight.,"IPC 392, IPC 307"
+INC-00850,The victim was attacked with a sharp weapon.,"IPC 392, IPC 323, IPC 420"
+INC-00851,An attempt to murder was thwarted by the police.,IPC 323
+INC-00852,The assailant assaulted a woman in the market.,"IPC 420, IPC 302"
+INC-00853,A car was stolen from the parking lot.,"IPC 324, IPC 379"
+INC-00854,The victim was attacked with a sharp weapon.,IPC 323
+INC-00855,A man was caught cheating someone in a business deal.,"IPC 354, IPC 324, IPC 304"
+INC-00856,Hurt caused during a heated altercation.,IPC 304
+INC-00857,A person was grievously injured in a fight.,"IPC 354, IPC 307, IPC 420"
+INC-00858,A man was caught cheating someone in a business deal.,IPC 323
+INC-00859,Hurt caused during a heated altercation.,"IPC 392, IPC 304, IPC 324"
+INC-00860,A person was grievously injured in a fight.,IPC 307
+INC-00861,Hurt caused during a heated altercation.,"IPC 354, IPC 379, IPC 420"
+INC-00862,The victim was attacked with a sharp weapon.,"IPC 323, IPC 420"
+INC-00863,A person was grievously injured in a fight.,"IPC 379, IPC 324"
+INC-00864,A person was murdered in broad daylight.,"IPC 379, IPC 323, IPC 324"
+INC-00865,A person was grievously injured in a fight.,"IPC 498A, IPC 354, IPC 304"
+INC-00866,A person was murdered in broad daylight.,IPC 379
+INC-00867,A person was murdered in broad daylight.,"IPC 307, IPC 379, IPC 325"
+INC-00868,An attempt to murder was thwarted by the police.,"IPC 304, IPC 324"
+INC-00869,An attempt to murder was thwarted by the police.,IPC 307
+INC-00870,An attempt to murder was thwarted by the police.,IPC 379
+INC-00871,A person was murdered in broad daylight.,"IPC 307, IPC 498A"
+INC-00872,A man was caught cheating someone in a business deal.,"IPC 498A, IPC 302"
+INC-00873,A person was grievously injured in a fight.,"IPC 307, IPC 302, IPC 323"
+INC-00874,The assailant assaulted a woman in the market.,"IPC 302, IPC 304, IPC 420"
+INC-00875,A person was grievously injured in a fight.,IPC 498A
+INC-00876,A robbery was carried out at the local bank.,"IPC 324, IPC 420, IPC 302"
+INC-00877,A man was caught cheating someone in a business deal.,"IPC 420, IPC 392, IPC 325"
+INC-00878,A person was murdered in broad daylight.,"IPC 325, IPC 307, IPC 392"
+INC-00879,A robbery was carried out at the local bank.,"IPC 323, IPC 304, IPC 325"
+INC-00880,A car was stolen from the parking lot.,"IPC 304, IPC 302, IPC 354"
+INC-00881,The assailant assaulted a woman in the market.,"IPC 302, IPC 324"
+INC-00882,Hurt caused during a heated altercation.,"IPC 304, IPC 420, IPC 302"
+INC-00883,A robbery was carried out at the local bank.,IPC 420
+INC-00884,A person was murdered in broad daylight.,IPC 354
+INC-00885,Domestic violence case reported by the wife.,IPC 302
+INC-00886,An attempt to murder was thwarted by the police.,"IPC 498A, IPC 392"
+INC-00887,Hurt caused during a heated altercation.,"IPC 379, IPC 392, IPC 324"
+INC-00888,The assailant assaulted a woman in the market.,"IPC 323, IPC 354, IPC 304"
+INC-00889,Hurt caused during a heated altercation.,"IPC 323, IPC 324, IPC 354"
+INC-00890,Hurt caused during a heated altercation.,"IPC 354, IPC 325, IPC 307"
+INC-00891,A person was murdered in broad daylight.,"IPC 324, IPC 323"
+INC-00892,A person was grievously injured in a fight.,"IPC 324, IPC 420, IPC 302"
+INC-00893,A person was grievously injured in a fight.,IPC 324
+INC-00894,An attempt to murder was thwarted by the police.,"IPC 325, IPC 420"
+INC-00895,A car was stolen from the parking lot.,"IPC 302, IPC 323"
+INC-00896,A person was grievously injured in a fight.,"IPC 392, IPC 379"
+INC-00897,The assailant assaulted a woman in the market.,"IPC 323, IPC 498A, IPC 325"
+INC-00898,The assailant assaulted a woman in the market.,"IPC 304, IPC 392, IPC 498A"
+INC-00899,Domestic violence case reported by the wife.,"IPC 324, IPC 325"
+INC-00900,The victim was attacked with a sharp weapon.,IPC 498A
+INC-00901,Hurt caused during a heated altercation.,"IPC 420, IPC 354, IPC 307"
+INC-00902,A person was grievously injured in a fight.,IPC 304
+INC-00903,Hurt caused during a heated altercation.,"IPC 302, IPC 324"
+INC-00904,A robbery was carried out at the local bank.,"IPC 302, IPC 392"
+INC-00905,The victim was attacked with a sharp weapon.,IPC 392
+INC-00906,An attempt to murder was thwarted by the police.,IPC 392
+INC-00907,A robbery was carried out at the local bank.,"IPC 354, IPC 302"
+INC-00908,The assailant assaulted a woman in the market.,"IPC 324, IPC 420"
+INC-00909,Domestic violence case reported by the wife.,"IPC 392, IPC 324"
+INC-00910,A man was caught cheating someone in a business deal.,"IPC 354, IPC 420"
+INC-00911,An attempt to murder was thwarted by the police.,"IPC 325, IPC 498A"
+INC-00912,A person was grievously injured in a fight.,IPC 325
+INC-00913,A robbery was carried out at the local bank.,"IPC 325, IPC 354, IPC 302"
+INC-00914,A man was caught cheating someone in a business deal.,IPC 325
+INC-00915,A person was grievously injured in a fight.,IPC 323
+INC-00916,Domestic violence case reported by the wife.,"IPC 307, IPC 498A, IPC 392"
+INC-00917,A robbery was carried out at the local bank.,"IPC 325, IPC 324, IPC 302"
+INC-00918,A car was stolen from the parking lot.,"IPC 307, IPC 323, IPC 379"
+INC-00919,A car was stolen from the parking lot.,"IPC 392, IPC 302"
+INC-00920,A car was stolen from the parking lot.,IPC 304
+INC-00921,Hurt caused during a heated altercation.,IPC 304
+INC-00922,A person was grievously injured in a fight.,"IPC 420, IPC 323, IPC 324"
+INC-00923,A person was murdered in broad daylight.,IPC 392
+INC-00924,Domestic violence case reported by the wife.,IPC 325
+INC-00925,A man was caught cheating someone in a business deal.,"IPC 302, IPC 307, IPC 325"
+INC-00926,The victim was attacked with a sharp weapon.,"IPC 392, IPC 379, IPC 498A"
+INC-00927,A robbery was carried out at the local bank.,"IPC 325, IPC 498A, IPC 420"
+INC-00928,The victim was attacked with a sharp weapon.,"IPC 354, IPC 420, IPC 379"
+INC-00929,A man was caught cheating someone in a business deal.,IPC 325
+INC-00930,An attempt to murder was thwarted by the police.,IPC 323
+INC-00931,A robbery was carried out at the local bank.,IPC 420
+INC-00932,A person was grievously injured in a fight.,"IPC 324, IPC 498A"
+INC-00933,Hurt caused during a heated altercation.,"IPC 302, IPC 325"
+INC-00934,A robbery was carried out at the local bank.,"IPC 354, IPC 392"
+INC-00935,A robbery was carried out at the local bank.,"IPC 304, IPC 325, IPC 392"
+INC-00936,An attempt to murder was thwarted by the police.,"IPC 323, IPC 379"
+INC-00937,A robbery was carried out at the local bank.,"IPC 379, IPC 304"
+INC-00938,An attempt to murder was thwarted by the police.,"IPC 420, IPC 392, IPC 302"
+INC-00939,A man was caught cheating someone in a business deal.,IPC 324
+INC-00940,A person was murdered in broad daylight.,"IPC 324, IPC 392"
+INC-00941,The assailant assaulted a woman in the market.,"IPC 498A, IPC 392, IPC 354"
+INC-00942,A man was caught cheating someone in a business deal.,"IPC 323, IPC 325"
+INC-00943,A robbery was carried out at the local bank.,"IPC 498A, IPC 379"
+INC-00944,A person was grievously injured in a fight.,"IPC 379, IPC 392, IPC 304"
+INC-00945,An attempt to murder was thwarted by the police.,"IPC 325, IPC 302, IPC 307"
+INC-00946,A robbery was carried out at the local bank.,IPC 498A
+INC-00947,Hurt caused during a heated altercation.,"IPC 498A, IPC 354, IPC 392"
+INC-00948,A robbery was carried out at the local bank.,"IPC 379, IPC 304"
+INC-00949,An attempt to murder was thwarted by the police.,"IPC 324, IPC 304"
+INC-00950,The assailant assaulted a woman in the market.,IPC 498A
+INC-00951,Hurt caused during a heated altercation.,"IPC 324, IPC 304, IPC 392"
+INC-00952,A man was caught cheating someone in a business deal.,IPC 392
+INC-00953,A person was murdered in broad daylight.,"IPC 392, IPC 307"
+INC-00954,An attempt to murder was thwarted by the police.,"IPC 307, IPC 379, IPC 323"
+INC-00955,A car was stolen from the parking lot.,"IPC 354, IPC 323"
+INC-00956,A man was caught cheating someone in a business deal.,"IPC 324, IPC 307"
+INC-00957,A man was caught cheating someone in a business deal.,"IPC 304, IPC 354, IPC 420"
+INC-00958,A car was stolen from the parking lot.,IPC 323
+INC-00959,A person was murdered in broad daylight.,IPC 307
+INC-00960,A person was grievously injured in a fight.,IPC 325
+INC-00961,A person was murdered in broad daylight.,"IPC 324, IPC 304"
+INC-00962,A car was stolen from the parking lot.,"IPC 307, IPC 498A, IPC 302"
+INC-00963,Domestic violence case reported by the wife.,"IPC 325, IPC 302, IPC 498A"
+INC-00964,A man was caught cheating someone in a business deal.,IPC 302
+INC-00965,The victim was attacked with a sharp weapon.,"IPC 302, IPC 323"
+INC-00966,A car was stolen from the parking lot.,IPC 304
+INC-00967,Domestic violence case reported by the wife.,"IPC 324, IPC 379, IPC 323"
+INC-00968,The victim was attacked with a sharp weapon.,"IPC 324, IPC 323, IPC 304"
+INC-00969,A person was grievously injured in a fight.,"IPC 307, IPC 420"
+INC-00970,A robbery was carried out at the local bank.,"IPC 392, IPC 304, IPC 323"
+INC-00971,A person was murdered in broad daylight.,"IPC 304, IPC 307"
+INC-00972,The assailant assaulted a woman in the market.,"IPC 323, IPC 392, IPC 354"
+INC-00973,A man was caught cheating someone in a business deal.,"IPC 498A, IPC 420"
+INC-00974,The assailant assaulted a woman in the market.,"IPC 420, IPC 323"
+INC-00975,The assailant assaulted a woman in the market.,"IPC 325, IPC 323, IPC 420"
+INC-00976,A man was caught cheating someone in a business deal.,"IPC 302, IPC 420"
+INC-00977,A robbery was carried out at the local bank.,"IPC 304, IPC 324"
+INC-00978,Domestic violence case reported by the wife.,"IPC 325, IPC 498A"
+INC-00979,The victim was attacked with a sharp weapon.,"IPC 302, IPC 325, IPC 307"
+INC-00980,A robbery was carried out at the local bank.,"IPC 302, IPC 379, IPC 354"
+INC-00981,A person was grievously injured in a fight.,"IPC 325, IPC 323"
+INC-00982,A person was grievously injured in a fight.,"IPC 324, IPC 307, IPC 325"
+INC-00983,The victim was attacked with a sharp weapon.,"IPC 302, IPC 307, IPC 354"
+INC-00984,A car was stolen from the parking lot.,"IPC 420, IPC 307, IPC 323"
+INC-00985,A robbery was carried out at the local bank.,"IPC 325, IPC 307, IPC 324"
+INC-00986,A person was murdered in broad daylight.,"IPC 392, IPC 420, IPC 304"
+INC-00987,Domestic violence case reported by the wife.,IPC 354
+INC-00988,Domestic violence case reported by the wife.,IPC 354
+INC-00989,The assailant assaulted a woman in the market.,"IPC 324, IPC 392, IPC 325"
+INC-00990,Hurt caused during a heated altercation.,"IPC 324, IPC 379"
+INC-00991,An attempt to murder was thwarted by the police.,IPC 498A
+INC-00992,The victim was attacked with a sharp weapon.,"IPC 323, IPC 307, IPC 324"
+INC-00993,A person was grievously injured in a fight.,IPC 325
+INC-00994,The assailant assaulted a woman in the market.,"IPC 302, IPC 325, IPC 498A"
+INC-00995,A car was stolen from the parking lot.,"IPC 324, IPC 307"
+INC-00996,Domestic violence case reported by the wife.,IPC 325
+INC-00997,A car was stolen from the parking lot.,"IPC 325, IPC 307"
+INC-00998,The assailant assaulted a woman in the market.,"IPC 307, IPC 304, IPC 354"
+INC-00999,The victim was attacked with a sharp weapon.,"IPC 379, IPC 498A"
+INC-01000,The victim was attacked with a sharp weapon.,"IPC 392, IPC 302, IPC 324"
+INC-01001,The victim was attacked with a sharp weapon.,IPC 420
+INC-01002,A person was grievously injured in a fight.,"IPC 498A, IPC 420, IPC 354"
+INC-01003,A person was murdered in broad daylight.,IPC 420
+INC-01004,The victim was attacked with a sharp weapon.,"IPC 498A, IPC 392, IPC 307"
+INC-01005,The victim was attacked with a sharp weapon.,"IPC 302, IPC 307"
+INC-01006,A robbery was carried out at the local bank.,IPC 354
+INC-01007,The assailant assaulted a woman in the market.,"IPC 325, IPC 304"
+INC-01008,A car was stolen from the parking lot.,IPC 498A
+INC-01009,Hurt caused during a heated altercation.,"IPC 325, IPC 324"
+INC-01010,The assailant assaulted a woman in the market.,IPC 323
+INC-01011,A person was grievously injured in a fight.,"IPC 325, IPC 307, IPC 324"
+INC-01012,The victim was attacked with a sharp weapon.,"IPC 325, IPC 498A"
+INC-01013,The victim was attacked with a sharp weapon.,"IPC 325, IPC 354"
+INC-01014,A man was caught cheating someone in a business deal.,"IPC 420, IPC 324, IPC 392"
+INC-01015,A car was stolen from the parking lot.,IPC 324
+INC-01016,Domestic violence case reported by the wife.,"IPC 420, IPC 302, IPC 392"
+INC-01017,Hurt caused during a heated altercation.,"IPC 325, IPC 379, IPC 498A"
+INC-01018,A person was murdered in broad daylight.,IPC 307
+INC-01019,Hurt caused during a heated altercation.,"IPC 304, IPC 302"
+INC-01020,An attempt to murder was thwarted by the police.,IPC 307
+INC-01021,A person was murdered in broad daylight.,"IPC 354, IPC 392, IPC 420"
+INC-01022,A robbery was carried out at the local bank.,"IPC 392, IPC 323"
+INC-01023,The victim was attacked with a sharp weapon.,IPC 307
+INC-01024,Hurt caused during a heated altercation.,IPC 307
+INC-01025,A person was murdered in broad daylight.,"IPC 304, IPC 498A, IPC 325"
+INC-01026,A car was stolen from the parking lot.,"IPC 379, IPC 354, IPC 392"
+INC-01027,A person was grievously injured in a fight.,IPC 302
+INC-01028,The victim was attacked with a sharp weapon.,"IPC 498A, IPC 307"
+INC-01029,A person was grievously injured in a fight.,IPC 302
+INC-01030,A robbery was carried out at the local bank.,"IPC 354, IPC 498A"
+INC-01031,A robbery was carried out at the local bank.,"IPC 304, IPC 325, IPC 302"
+INC-01032,A person was murdered in broad daylight.,"IPC 324, IPC 323, IPC 325"
+INC-01033,A man was caught cheating someone in a business deal.,IPC 354
+INC-01034,An attempt to murder was thwarted by the police.,IPC 307
+INC-01035,An attempt to murder was thwarted by the police.,"IPC 323, IPC 379, IPC 354"
+INC-01036,Domestic violence case reported by the wife.,"IPC 323, IPC 354"
+INC-01037,A person was grievously injured in a fight.,IPC 304
+INC-01038,A car was stolen from the parking lot.,"IPC 392, IPC 307, IPC 354"
+INC-01039,An attempt to murder was thwarted by the police.,IPC 354
+INC-01040,A man was caught cheating someone in a business deal.,"IPC 392, IPC 354, IPC 379"
+INC-01041,The assailant assaulted a woman in the market.,"IPC 307, IPC 304, IPC 420"
+INC-01042,The victim was attacked with a sharp weapon.,"IPC 304, IPC 325"
+INC-01043,A robbery was carried out at the local bank.,IPC 304
+INC-01044,The victim was attacked with a sharp weapon.,"IPC 304, IPC 498A, IPC 302"
+INC-01045,A person was grievously injured in a fight.,IPC 307
+INC-01046,Hurt caused during a heated altercation.,IPC 302
+INC-01047,Domestic violence case reported by the wife.,IPC 498A
+INC-01048,A robbery was carried out at the local bank.,IPC 304
+INC-01049,Hurt caused during a heated altercation.,"IPC 379, IPC 324"
+INC-01050,A person was murdered in broad daylight.,"IPC 354, IPC 324"
+INC-01051,A person was murdered in broad daylight.,"IPC 302, IPC 323"
+INC-01052,A person was murdered in broad daylight.,IPC 323
+INC-01053,Hurt caused during a heated altercation.,"IPC 392, IPC 323, IPC 379"
+INC-01054,A car was stolen from the parking lot.,"IPC 302, IPC 392, IPC 307"
+INC-01055,A person was murdered in broad daylight.,IPC 379
+INC-01056,A person was murdered in broad daylight.,IPC 379
+INC-01057,A man was caught cheating someone in a business deal.,"IPC 304, IPC 392"
+INC-01058,An attempt to murder was thwarted by the police.,"IPC 323, IPC 379, IPC 307"
+INC-01059,A person was grievously injured in a fight.,IPC 323
+INC-01060,An attempt to murder was thwarted by the police.,"IPC 498A, IPC 307"
+INC-01061,An attempt to murder was thwarted by the police.,"IPC 420, IPC 304"
+INC-01062,A car was stolen from the parking lot.,IPC 304
+INC-01063,An attempt to murder was thwarted by the police.,"IPC 498A, IPC 379, IPC 302"
+INC-01064,Hurt caused during a heated altercation.,"IPC 420, IPC 323, IPC 379"
+INC-01065,Hurt caused during a heated altercation.,IPC 420
+INC-01066,A person was grievously injured in a fight.,"IPC 498A, IPC 392, IPC 379"
+INC-01067,The assailant assaulted a woman in the market.,"IPC 323, IPC 307"
+INC-01068,The assailant assaulted a woman in the market.,IPC 498A
+INC-01069,An attempt to murder was thwarted by the police.,IPC 323
+INC-01070,Hurt caused during a heated altercation.,"IPC 498A, IPC 392"
+INC-01071,An attempt to murder was thwarted by the police.,IPC 379
+INC-01072,A car was stolen from the parking lot.,"IPC 420, IPC 324, IPC 304"
+INC-01073,A robbery was carried out at the local bank.,"IPC 354, IPC 379"
+INC-01074,Domestic violence case reported by the wife.,"IPC 379, IPC 307, IPC 304"
+INC-01075,Hurt caused during a heated altercation.,"IPC 304, IPC 354"
+INC-01076,A person was grievously injured in a fight.,IPC 304
+INC-01077,A robbery was carried out at the local bank.,"IPC 379, IPC 498A"
+INC-01078,Domestic violence case reported by the wife.,"IPC 498A, IPC 324, IPC 325"
+INC-01079,A man was caught cheating someone in a business deal.,IPC 302
+INC-01080,The victim was attacked with a sharp weapon.,"IPC 392, IPC 379"
+INC-01081,Domestic violence case reported by the wife.,IPC 325
+INC-01082,An attempt to murder was thwarted by the police.,"IPC 379, IPC 325"
+INC-01083,The assailant assaulted a woman in the market.,"IPC 324, IPC 379"
+INC-01084,A person was grievously injured in a fight.,IPC 324
+INC-01085,The assailant assaulted a woman in the market.,"IPC 325, IPC 307, IPC 323"
+INC-01086,A person was grievously injured in a fight.,"IPC 498A, IPC 379"
+INC-01087,The victim was attacked with a sharp weapon.,"IPC 325, IPC 379"
+INC-01088,A man was caught cheating someone in a business deal.,IPC 323
+INC-01089,A person was murdered in broad daylight.,IPC 324
+INC-01090,An attempt to murder was thwarted by the police.,"IPC 324, IPC 392, IPC 307"
+INC-01091,An attempt to murder was thwarted by the police.,"IPC 302, IPC 420"
+INC-01092,A car was stolen from the parking lot.,IPC 420
+INC-01093,A person was grievously injured in a fight.,"IPC 498A, IPC 302, IPC 325"
+INC-01094,A car was stolen from the parking lot.,IPC 392
+INC-01095,A person was murdered in broad daylight.,"IPC 304, IPC 325"
+INC-01096,A robbery was carried out at the local bank.,"IPC 324, IPC 498A"
+INC-01097,The victim was attacked with a sharp weapon.,IPC 304
+INC-01098,Domestic violence case reported by the wife.,"IPC 307, IPC 498A"
+INC-01099,Hurt caused during a heated altercation.,"IPC 324, IPC 420, IPC 392"
+INC-01100,Domestic violence case reported by the wife.,"IPC 304, IPC 323, IPC 325"
+INC-01101,A person was murdered in broad daylight.,"IPC 304, IPC 324"
+INC-01102,A person was murdered in broad daylight.,"IPC 498A, IPC 302"
+INC-01103,A robbery was carried out at the local bank.,IPC 392
+INC-01104,A man was caught cheating someone in a business deal.,IPC 392
+INC-01105,Domestic violence case reported by the wife.,IPC 323
+INC-01106,An attempt to murder was thwarted by the police.,"IPC 324, IPC 304"
+INC-01107,Hurt caused during a heated altercation.,IPC 307
+INC-01108,Domestic violence case reported by the wife.,"IPC 325, IPC 379"
+INC-01109,A robbery was carried out at the local bank.,IPC 420
+INC-01110,A man was caught cheating someone in a business deal.,IPC 420
+INC-01111,A man was caught cheating someone in a business deal.,"IPC 498A, IPC 392, IPC 354"
+INC-01112,Hurt caused during a heated altercation.,IPC 307
+INC-01113,The victim was attacked with a sharp weapon.,IPC 325
+INC-01114,An attempt to murder was thwarted by the police.,"IPC 304, IPC 323"
+INC-01115,Hurt caused during a heated altercation.,IPC 304
+INC-01116,A car was stolen from the parking lot.,"IPC 325, IPC 420, IPC 392"
+INC-01117,A man was caught cheating someone in a business deal.,"IPC 323, IPC 379"
+INC-01118,A person was grievously injured in a fight.,IPC 307
+INC-01119,An attempt to murder was thwarted by the police.,"IPC 392, IPC 304"
+INC-01120,A robbery was carried out at the local bank.,"IPC 379, IPC 304, IPC 307"
+INC-01121,A person was grievously injured in a fight.,"IPC 379, IPC 392, IPC 304"
+INC-01122,A robbery was carried out at the local bank.,IPC 304
+INC-01123,The assailant assaulted a woman in the market.,"IPC 379, IPC 307, IPC 302"
+INC-01124,A person was grievously injured in a fight.,IPC 325
+INC-01125,The assailant assaulted a woman in the market.,"IPC 302, IPC 323, IPC 324"
+INC-01126,A robbery was carried out at the local bank.,"IPC 498A, IPC 323, IPC 325"
+INC-01127,The victim was attacked with a sharp weapon.,"IPC 379, IPC 307, IPC 392"
+INC-01128,The assailant assaulted a woman in the market.,"IPC 498A, IPC 420"
+INC-01129,A car was stolen from the parking lot.,IPC 420
+INC-01130,An attempt to murder was thwarted by the police.,"IPC 304, IPC 324"
+INC-01131,Hurt caused during a heated altercation.,"IPC 379, IPC 354"
+INC-01132,A robbery was carried out at the local bank.,"IPC 304, IPC 392"
+INC-01133,Domestic violence case reported by the wife.,"IPC 420, IPC 307"
+INC-01134,A car was stolen from the parking lot.,"IPC 392, IPC 323, IPC 302"
+INC-01135,A robbery was carried out at the local bank.,"IPC 498A, IPC 324, IPC 420"
+INC-01136,The assailant assaulted a woman in the market.,"IPC 324, IPC 304, IPC 420"
+INC-01137,A person was grievously injured in a fight.,"IPC 324, IPC 379, IPC 392"
+INC-01138,The victim was attacked with a sharp weapon.,IPC 392
+INC-01139,A car was stolen from the parking lot.,IPC 325
+INC-01140,An attempt to murder was thwarted by the police.,IPC 325
+INC-01141,A robbery was carried out at the local bank.,"IPC 420, IPC 379, IPC 307"
+INC-01142,Hurt caused during a heated altercation.,"IPC 354, IPC 304"
+INC-01143,The victim was attacked with a sharp weapon.,IPC 354
+INC-01144,A man was caught cheating someone in a business deal.,"IPC 307, IPC 325, IPC 302"
+INC-01145,A person was murdered in broad daylight.,"IPC 354, IPC 325"
+INC-01146,A car was stolen from the parking lot.,"IPC 498A, IPC 302"
+INC-01147,A person was murdered in broad daylight.,"IPC 325, IPC 304, IPC 323"
+INC-01148,A car was stolen from the parking lot.,"IPC 323, IPC 379"
+INC-01149,A car was stolen from the parking lot.,"IPC 354, IPC 304, IPC 302"
+INC-01150,The victim was attacked with a sharp weapon.,"IPC 325, IPC 324"
+INC-01151,A person was murdered in broad daylight.,IPC 323
+INC-01152,The assailant assaulted a woman in the market.,"IPC 323, IPC 354"
+INC-01153,An attempt to murder was thwarted by the police.,"IPC 325, IPC 323"
+INC-01154,A car was stolen from the parking lot.,IPC 323
+INC-01155,An attempt to murder was thwarted by the police.,"IPC 302, IPC 304"
+INC-01156,Domestic violence case reported by the wife.,IPC 323
+INC-01157,The assailant assaulted a woman in the market.,IPC 498A
+INC-01158,The victim was attacked with a sharp weapon.,IPC 392
+INC-01159,An attempt to murder was thwarted by the police.,IPC 498A
+INC-01160,The assailant assaulted a woman in the market.,"IPC 323, IPC 392, IPC 324"
+INC-01161,A man was caught cheating someone in a business deal.,IPC 302
+INC-01162,The assailant assaulted a woman in the market.,"IPC 307, IPC 325"
+INC-01163,A robbery was carried out at the local bank.,"IPC 302, IPC 354, IPC 392"
+INC-01164,A robbery was carried out at the local bank.,IPC 420
+INC-01165,Hurt caused during a heated altercation.,"IPC 498A, IPC 304"
+INC-01166,Hurt caused during a heated altercation.,"IPC 323, IPC 307"
+INC-01167,A person was murdered in broad daylight.,"IPC 420, IPC 323"
+INC-01168,The assailant assaulted a woman in the market.,"IPC 324, IPC 304, IPC 392"
+INC-01169,A robbery was carried out at the local bank.,"IPC 354, IPC 304, IPC 323"
+INC-01170,The assailant assaulted a woman in the market.,IPC 302
+INC-01171,A person was murdered in broad daylight.,IPC 354
+INC-01172,Domestic violence case reported by the wife.,IPC 498A
+INC-01173,An attempt to murder was thwarted by the police.,"IPC 420, IPC 392, IPC 325"
+INC-01174,An attempt to murder was thwarted by the police.,"IPC 304, IPC 325, IPC 354"
+INC-01175,Hurt caused during a heated altercation.,"IPC 324, IPC 304"
+INC-01176,A robbery was carried out at the local bank.,"IPC 304, IPC 307"
+INC-01177,A person was murdered in broad daylight.,IPC 302
+INC-01178,A robbery was carried out at the local bank.,"IPC 324, IPC 420"
+INC-01179,A robbery was carried out at the local bank.,IPC 324
+INC-01180,The assailant assaulted a woman in the market.,"IPC 379, IPC 420"
+INC-01181,A car was stolen from the parking lot.,IPC 323
+INC-01182,Hurt caused during a heated altercation.,"IPC 354, IPC 392, IPC 498A"
+INC-01183,Domestic violence case reported by the wife.,"IPC 379, IPC 325, IPC 323"
+INC-01184,A man was caught cheating someone in a business deal.,"IPC 302, IPC 304"
+INC-01185,A robbery was carried out at the local bank.,"IPC 324, IPC 354"
+INC-01186,The assailant assaulted a woman in the market.,"IPC 324, IPC 354"
+INC-01187,The assailant assaulted a woman in the market.,"IPC 304, IPC 392, IPC 325"
+INC-01188,An attempt to murder was thwarted by the police.,"IPC 325, IPC 392"
+INC-01189,A person was grievously injured in a fight.,"IPC 307, IPC 379, IPC 420"
+INC-01190,A car was stolen from the parking lot.,"IPC 324, IPC 304"
+INC-01191,A car was stolen from the parking lot.,"IPC 392, IPC 420"
+INC-01192,An attempt to murder was thwarted by the police.,"IPC 392, IPC 304"
+INC-01193,A car was stolen from the parking lot.,"IPC 420, IPC 324"
+INC-01194,An attempt to murder was thwarted by the police.,"IPC 324, IPC 379"
+INC-01195,A man was caught cheating someone in a business deal.,"IPC 498A, IPC 304, IPC 324"
+INC-01196,A person was murdered in broad daylight.,"IPC 323, IPC 302, IPC 379"
+INC-01197,The victim was attacked with a sharp weapon.,"IPC 302, IPC 324, IPC 325"
+INC-01198,Domestic violence case reported by the wife.,"IPC 498A, IPC 325"
+INC-01199,An attempt to murder was thwarted by the police.,"IPC 379, IPC 498A, IPC 324"
+INC-01200,The victim was attacked with a sharp weapon.,"IPC 302, IPC 498A, IPC 354"
+INC-01201,The assailant assaulted a woman in the market.,"IPC 307, IPC 323, IPC 302"
+INC-01202,The assailant assaulted a woman in the market.,"IPC 307, IPC 379"
+INC-01203,The assailant assaulted a woman in the market.,"IPC 420, IPC 302, IPC 498A"
+INC-01204,A man was caught cheating someone in a business deal.,"IPC 379, IPC 323"
+INC-01205,The assailant assaulted a woman in the market.,IPC 302
+INC-01206,An attempt to murder was thwarted by the police.,"IPC 304, IPC 302, IPC 325"
+INC-01207,A robbery was carried out at the local bank.,IPC 325
+INC-01208,Hurt caused during a heated altercation.,"IPC 304, IPC 307"
+INC-01209,A person was murdered in broad daylight.,IPC 302
+INC-01210,A car was stolen from the parking lot.,IPC 325
+INC-01211,Domestic violence case reported by the wife.,"IPC 498A, IPC 307"
+INC-01212,A man was caught cheating someone in a business deal.,"IPC 392, IPC 379"
+INC-01213,Hurt caused during a heated altercation.,"IPC 354, IPC 304, IPC 420"
+INC-01214,A robbery was carried out at the local bank.,"IPC 304, IPC 392"
+INC-01215,A car was stolen from the parking lot.,IPC 324
+INC-01216,An attempt to murder was thwarted by the police.,"IPC 354, IPC 325"
+INC-01217,A robbery was carried out at the local bank.,"IPC 379, IPC 498A"
+INC-01218,The assailant assaulted a woman in the market.,IPC 420
+INC-01219,The victim was attacked with a sharp weapon.,"IPC 498A, IPC 392, IPC 354"
+INC-01220,Domestic violence case reported by the wife.,"IPC 307, IPC 323, IPC 354"
+INC-01221,A person was murdered in broad daylight.,IPC 379
+INC-01222,An attempt to murder was thwarted by the police.,"IPC 420, IPC 379, IPC 304"
+INC-01223,Domestic violence case reported by the wife.,"IPC 324, IPC 304"
+INC-01224,Hurt caused during a heated altercation.,"IPC 354, IPC 325, IPC 420"
+INC-01225,A man was caught cheating someone in a business deal.,"IPC 498A, IPC 304"
+INC-01226,Hurt caused during a heated altercation.,"IPC 420, IPC 323"
+INC-01227,The assailant assaulted a woman in the market.,"IPC 392, IPC 379"
+INC-01228,A person was murdered in broad daylight.,"IPC 420, IPC 323"
+INC-01229,A person was murdered in broad daylight.,"IPC 324, IPC 379"
+INC-01230,A person was grievously injured in a fight.,IPC 304
+INC-01231,A person was murdered in broad daylight.,IPC 379
+INC-01232,A person was murdered in broad daylight.,"IPC 354, IPC 324, IPC 302"
+INC-01233,Hurt caused during a heated altercation.,IPC 420
+INC-01234,Domestic violence case reported by the wife.,IPC 302
+INC-01235,A car was stolen from the parking lot.,"IPC 392, IPC 304"
+INC-01236,Hurt caused during a heated altercation.,IPC 302
+INC-01237,A person was grievously injured in a fight.,"IPC 304, IPC 323"
+INC-01238,The victim was attacked with a sharp weapon.,"IPC 392, IPC 302"
+INC-01239,Hurt caused during a heated altercation.,IPC 307
+INC-01240,The victim was attacked with a sharp weapon.,"IPC 354, IPC 325, IPC 323"
+INC-01241,The assailant assaulted a woman in the market.,"IPC 323, IPC 307, IPC 302"
+INC-01242,An attempt to murder was thwarted by the police.,"IPC 325, IPC 392"
+INC-01243,A person was grievously injured in a fight.,IPC 498A
+INC-01244,A person was grievously injured in a fight.,"IPC 325, IPC 307, IPC 304"
+INC-01245,A person was murdered in broad daylight.,IPC 304
+INC-01246,The assailant assaulted a woman in the market.,"IPC 304, IPC 302, IPC 354"
+INC-01247,Domestic violence case reported by the wife.,"IPC 302, IPC 392"
+INC-01248,The assailant assaulted a woman in the market.,"IPC 324, IPC 379"
+INC-01249,A person was grievously injured in a fight.,"IPC 302, IPC 324"
+INC-01250,A man was caught cheating someone in a business deal.,"IPC 307, IPC 325"
+INC-01251,An attempt to murder was thwarted by the police.,"IPC 325, IPC 498A, IPC 379"
+INC-01252,A person was grievously injured in a fight.,"IPC 307, IPC 392, IPC 325"
+INC-01253,Hurt caused during a heated altercation.,"IPC 323, IPC 392, IPC 420"
+INC-01254,An attempt to murder was thwarted by the police.,"IPC 354, IPC 379, IPC 304"
+INC-01255,A robbery was carried out at the local bank.,"IPC 323, IPC 498A, IPC 379"
+INC-01256,A car was stolen from the parking lot.,IPC 325
+INC-01257,An attempt to murder was thwarted by the police.,"IPC 304, IPC 498A, IPC 324"
+INC-01258,A man was caught cheating someone in a business deal.,"IPC 420, IPC 324, IPC 323"
+INC-01259,The victim was attacked with a sharp weapon.,"IPC 324, IPC 354"
+INC-01260,A person was grievously injured in a fight.,"IPC 324, IPC 325, IPC 420"
+INC-01261,Hurt caused during a heated altercation.,"IPC 304, IPC 420"
+INC-01262,A man was caught cheating someone in a business deal.,IPC 307
+INC-01263,A person was grievously injured in a fight.,"IPC 324, IPC 323"
+INC-01264,An attempt to murder was thwarted by the police.,IPC 323
+INC-01265,A robbery was carried out at the local bank.,IPC 304
+INC-01266,The assailant assaulted a woman in the market.,IPC 354
+INC-01267,A car was stolen from the parking lot.,"IPC 302, IPC 354, IPC 498A"
+INC-01268,A man was caught cheating someone in a business deal.,"IPC 324, IPC 302"
+INC-01269,A robbery was carried out at the local bank.,"IPC 304, IPC 392"
+INC-01270,A robbery was carried out at the local bank.,"IPC 323, IPC 302, IPC 304"
+INC-01271,A robbery was carried out at the local bank.,"IPC 420, IPC 325, IPC 392"
+INC-01272,A car was stolen from the parking lot.,"IPC 307, IPC 354"
+INC-01273,The assailant assaulted a woman in the market.,IPC 325
+INC-01274,A person was grievously injured in a fight.,IPC 420
+INC-01275,A car was stolen from the parking lot.,"IPC 498A, IPC 392"
+INC-01276,A robbery was carried out at the local bank.,"IPC 392, IPC 379, IPC 307"
+INC-01277,The victim was attacked with a sharp weapon.,"IPC 304, IPC 324"
+INC-01278,A man was caught cheating someone in a business deal.,"IPC 354, IPC 325"
+INC-01279,A robbery was carried out at the local bank.,IPC 498A
+INC-01280,The victim was attacked with a sharp weapon.,"IPC 354, IPC 392"
+INC-01281,The assailant assaulted a woman in the market.,"IPC 302, IPC 304"
+INC-01282,A man was caught cheating someone in a business deal.,"IPC 392, IPC 379"
+INC-01283,A person was murdered in broad daylight.,IPC 304
+INC-01284,The victim was attacked with a sharp weapon.,"IPC 307, IPC 323, IPC 302"
+INC-01285,Hurt caused during a heated altercation.,"IPC 420, IPC 392, IPC 307"
+INC-01286,A person was murdered in broad daylight.,"IPC 379, IPC 307"
+INC-01287,A car was stolen from the parking lot.,IPC 302
+INC-01288,Domestic violence case reported by the wife.,IPC 302
+INC-01289,A person was murdered in broad daylight.,"IPC 324, IPC 354, IPC 420"
+INC-01290,Domestic violence case reported by the wife.,IPC 307
+INC-01291,A robbery was carried out at the local bank.,"IPC 323, IPC 324"
+INC-01292,The victim was attacked with a sharp weapon.,IPC 304
+INC-01293,The assailant assaulted a woman in the market.,IPC 354
+INC-01294,A person was murdered in broad daylight.,"IPC 324, IPC 354"
+INC-01295,A person was murdered in broad daylight.,"IPC 302, IPC 323, IPC 307"
+INC-01296,Domestic violence case reported by the wife.,"IPC 379, IPC 392, IPC 354"
+INC-01297,Domestic violence case reported by the wife.,IPC 302
+INC-01298,A person was grievously injured in a fight.,"IPC 325, IPC 304"
+INC-01299,An attempt to murder was thwarted by the police.,IPC 323
+INC-01300,A man was caught cheating someone in a business deal.,IPC 325
+INC-01301,Hurt caused during a heated altercation.,"IPC 302, IPC 379"
+INC-01302,A man was caught cheating someone in a business deal.,"IPC 354, IPC 302"
+INC-01303,Domestic violence case reported by the wife.,"IPC 379, IPC 325"
+INC-01304,Hurt caused during a heated altercation.,IPC 302
+INC-01305,A man was caught cheating someone in a business deal.,"IPC 420, IPC 302, IPC 325"
+INC-01306,The victim was attacked with a sharp weapon.,"IPC 325, IPC 354, IPC 498A"
+INC-01307,Hurt caused during a heated altercation.,"IPC 392, IPC 304, IPC 420"
+INC-01308,Hurt caused during a heated altercation.,IPC 307
+INC-01309,Hurt caused during a heated altercation.,"IPC 307, IPC 302, IPC 420"
+INC-01310,Hurt caused during a heated altercation.,"IPC 304, IPC 498A"
+INC-01311,The assailant assaulted a woman in the market.,IPC 392
+INC-01312,The victim was attacked with a sharp weapon.,"IPC 323, IPC 354, IPC 379"
+INC-01313,A person was murdered in broad daylight.,IPC 323
+INC-01314,A robbery was carried out at the local bank.,"IPC 302, IPC 379"
+INC-01315,A robbery was carried out at the local bank.,"IPC 354, IPC 324"
+INC-01316,A man was caught cheating someone in a business deal.,"IPC 302, IPC 325, IPC 323"
+INC-01317,A person was murdered in broad daylight.,IPC 498A
+INC-01318,The assailant assaulted a woman in the market.,"IPC 324, IPC 325"
+INC-01319,The assailant assaulted a woman in the market.,"IPC 323, IPC 325"
+INC-01320,The victim was attacked with a sharp weapon.,IPC 304
+INC-01321,A man was caught cheating someone in a business deal.,"IPC 325, IPC 302, IPC 323"
+INC-01322,Hurt caused during a heated altercation.,IPC 379
+INC-01323,A car was stolen from the parking lot.,IPC 323
+INC-01324,An attempt to murder was thwarted by the police.,"IPC 420, IPC 354"
+INC-01325,A robbery was carried out at the local bank.,"IPC 498A, IPC 325"
+INC-01326,A person was murdered in broad daylight.,"IPC 323, IPC 354"
+INC-01327,An attempt to murder was thwarted by the police.,"IPC 307, IPC 420, IPC 302"
+INC-01328,An attempt to murder was thwarted by the police.,"IPC 302, IPC 324, IPC 379"
+INC-01329,An attempt to murder was thwarted by the police.,IPC 392
+INC-01330,Hurt caused during a heated altercation.,"IPC 302, IPC 392"
+INC-01331,A robbery was carried out at the local bank.,"IPC 498A, IPC 323, IPC 392"
+INC-01332,Domestic violence case reported by the wife.,"IPC 498A, IPC 354"
+INC-01333,A car was stolen from the parking lot.,IPC 392
+INC-01334,A robbery was carried out at the local bank.,"IPC 420, IPC 323, IPC 325"
+INC-01335,Hurt caused during a heated altercation.,"IPC 392, IPC 498A"
+INC-01336,The victim was attacked with a sharp weapon.,"IPC 379, IPC 324, IPC 323"
+INC-01337,A man was caught cheating someone in a business deal.,IPC 307
+INC-01338,A car was stolen from the parking lot.,"IPC 323, IPC 304"
+INC-01339,The victim was attacked with a sharp weapon.,IPC 379
+INC-01340,A car was stolen from the parking lot.,IPC 354
+INC-01341,A car was stolen from the parking lot.,"IPC 302, IPC 324"
+INC-01342,A man was caught cheating someone in a business deal.,IPC 323
+INC-01343,An attempt to murder was thwarted by the police.,"IPC 302, IPC 392, IPC 304"
+INC-01344,A robbery was carried out at the local bank.,IPC 302
+INC-01345,A robbery was carried out at the local bank.,IPC 325
+INC-01346,An attempt to murder was thwarted by the police.,"IPC 420, IPC 324, IPC 498A"
+INC-01347,A person was murdered in broad daylight.,"IPC 354, IPC 420, IPC 379"
+INC-01348,Hurt caused during a heated altercation.,IPC 325
+INC-01349,Domestic violence case reported by the wife.,"IPC 323, IPC 379"
+INC-01350,An attempt to murder was thwarted by the police.,"IPC 307, IPC 323"
+INC-01351,An attempt to murder was thwarted by the police.,"IPC 420, IPC 302, IPC 325"
+INC-01352,Hurt caused during a heated altercation.,"IPC 304, IPC 324, IPC 420"
+INC-01353,A person was murdered in broad daylight.,IPC 302
+INC-01354,A robbery was carried out at the local bank.,"IPC 307, IPC 324, IPC 498A"
+INC-01355,Domestic violence case reported by the wife.,IPC 354
+INC-01356,A robbery was carried out at the local bank.,"IPC 392, IPC 307"
+INC-01357,The assailant assaulted a woman in the market.,"IPC 324, IPC 302, IPC 354"
+INC-01358,The assailant assaulted a woman in the market.,"IPC 498A, IPC 307"
+INC-01359,Hurt caused during a heated altercation.,IPC 379
+INC-01360,A person was grievously injured in a fight.,"IPC 304, IPC 307, IPC 325"
+INC-01361,Hurt caused during a heated altercation.,"IPC 307, IPC 354, IPC 325"
+INC-01362,An attempt to murder was thwarted by the police.,"IPC 304, IPC 392, IPC 323"
+INC-01363,A robbery was carried out at the local bank.,IPC 498A
+INC-01364,An attempt to murder was thwarted by the police.,"IPC 354, IPC 498A"
+INC-01365,A person was grievously injured in a fight.,IPC 302
+INC-01366,A car was stolen from the parking lot.,"IPC 324, IPC 304, IPC 498A"
+INC-01367,A car was stolen from the parking lot.,"IPC 307, IPC 324"
+INC-01368,A car was stolen from the parking lot.,"IPC 498A, IPC 379"
+INC-01369,A robbery was carried out at the local bank.,IPC 498A
+INC-01370,A robbery was carried out at the local bank.,IPC 379
+INC-01371,Hurt caused during a heated altercation.,"IPC 498A, IPC 302"
+INC-01372,An attempt to murder was thwarted by the police.,IPC 498A
+INC-01373,A robbery was carried out at the local bank.,"IPC 325, IPC 498A, IPC 420"
+INC-01374,A robbery was carried out at the local bank.,"IPC 498A, IPC 354"
+INC-01375,A man was caught cheating someone in a business deal.,IPC 379
+INC-01376,The victim was attacked with a sharp weapon.,IPC 324
+INC-01377,Domestic violence case reported by the wife.,"IPC 498A, IPC 307"
+INC-01378,The assailant assaulted a woman in the market.,"IPC 324, IPC 307"
+INC-01379,A person was grievously injured in a fight.,IPC 379
+INC-01380,A person was grievously injured in a fight.,"IPC 323, IPC 302, IPC 304"
+INC-01381,An attempt to murder was thwarted by the police.,"IPC 323, IPC 392"
+INC-01382,A person was grievously injured in a fight.,"IPC 392, IPC 302, IPC 379"
+INC-01383,Domestic violence case reported by the wife.,"IPC 354, IPC 304"
+INC-01384,The victim was attacked with a sharp weapon.,"IPC 304, IPC 302, IPC 498A"
+INC-01385,A car was stolen from the parking lot.,"IPC 392, IPC 325"
+INC-01386,A man was caught cheating someone in a business deal.,"IPC 420, IPC 325"
+INC-01387,A car was stolen from the parking lot.,IPC 304
+INC-01388,A person was murdered in broad daylight.,"IPC 307, IPC 302, IPC 498A"
+INC-01389,Domestic violence case reported by the wife.,"IPC 498A, IPC 304"
+INC-01390,A robbery was carried out at the local bank.,IPC 325
+INC-01391,The victim was attacked with a sharp weapon.,"IPC 304, IPC 307"
+INC-01392,Hurt caused during a heated altercation.,IPC 323
+INC-01393,A man was caught cheating someone in a business deal.,"IPC 379, IPC 307"
+INC-01394,A car was stolen from the parking lot.,"IPC 323, IPC 392"
+INC-01395,Hurt caused during a heated altercation.,"IPC 307, IPC 325"
+INC-01396,A person was grievously injured in a fight.,IPC 307
+INC-01397,A person was murdered in broad daylight.,"IPC 379, IPC 324"
+INC-01398,The assailant assaulted a woman in the market.,"IPC 323, IPC 302, IPC 392"
+INC-01399,A car was stolen from the parking lot.,"IPC 498A, IPC 324"
+INC-01400,A car was stolen from the parking lot.,"IPC 420, IPC 307, IPC 498A"
+INC-01401,A robbery was carried out at the local bank.,"IPC 420, IPC 302"
+INC-01402,The victim was attacked with a sharp weapon.,"IPC 324, IPC 304, IPC 392"
+INC-01403,Domestic violence case reported by the wife.,IPC 354
+INC-01404,A person was grievously injured in a fight.,"IPC 302, IPC 323, IPC 379"
+INC-01405,Domestic violence case reported by the wife.,"IPC 392, IPC 307, IPC 323"
+INC-01406,The assailant assaulted a woman in the market.,IPC 420
+INC-01407,A man was caught cheating someone in a business deal.,"IPC 354, IPC 392, IPC 325"
+INC-01408,A car was stolen from the parking lot.,IPC 307
+INC-01409,The victim was attacked with a sharp weapon.,"IPC 354, IPC 420"
+INC-01410,Domestic violence case reported by the wife.,"IPC 324, IPC 379"
+INC-01411,An attempt to murder was thwarted by the police.,IPC 392
+INC-01412,The assailant assaulted a woman in the market.,IPC 379
+INC-01413,A car was stolen from the parking lot.,"IPC 324, IPC 420"
+INC-01414,A person was grievously injured in a fight.,"IPC 325, IPC 324, IPC 304"
+INC-01415,A person was grievously injured in a fight.,IPC 498A
+INC-01416,A man was caught cheating someone in a business deal.,IPC 392
+INC-01417,A person was grievously injured in a fight.,"IPC 304, IPC 392, IPC 498A"
+INC-01418,Hurt caused during a heated altercation.,"IPC 420, IPC 323, IPC 379"
+INC-01419,A person was murdered in broad daylight.,"IPC 307, IPC 324, IPC 302"
+INC-01420,A person was murdered in broad daylight.,IPC 379
+INC-01421,Hurt caused during a heated altercation.,"IPC 498A, IPC 307"
+INC-01422,Domestic violence case reported by the wife.,"IPC 379, IPC 323"
+INC-01423,A robbery was carried out at the local bank.,"IPC 392, IPC 420"
+INC-01424,The assailant assaulted a woman in the market.,IPC 324
+INC-01425,A car was stolen from the parking lot.,"IPC 354, IPC 498A"
+INC-01426,Hurt caused during a heated altercation.,"IPC 392, IPC 323, IPC 324"
+INC-01427,The assailant assaulted a woman in the market.,IPC 379
+INC-01428,A robbery was carried out at the local bank.,"IPC 324, IPC 302"
+INC-01429,A person was grievously injured in a fight.,"IPC 302, IPC 498A"
+INC-01430,Domestic violence case reported by the wife.,IPC 324
+INC-01431,Hurt caused during a heated altercation.,"IPC 323, IPC 354, IPC 498A"
+INC-01432,An attempt to murder was thwarted by the police.,IPC 420
+INC-01433,The victim was attacked with a sharp weapon.,IPC 498A
+INC-01434,The victim was attacked with a sharp weapon.,"IPC 307, IPC 498A, IPC 324"
+INC-01435,Hurt caused during a heated altercation.,"IPC 304, IPC 307, IPC 498A"
+INC-01436,A man was caught cheating someone in a business deal.,IPC 498A
+INC-01437,A car was stolen from the parking lot.,"IPC 324, IPC 498A, IPC 379"
+INC-01438,A man was caught cheating someone in a business deal.,"IPC 304, IPC 323, IPC 354"
+INC-01439,An attempt to murder was thwarted by the police.,IPC 354
+INC-01440,The assailant assaulted a woman in the market.,IPC 325
+INC-01441,A person was murdered in broad daylight.,IPC 302
+INC-01442,A robbery was carried out at the local bank.,"IPC 392, IPC 325, IPC 307"
+INC-01443,A person was grievously injured in a fight.,"IPC 379, IPC 354, IPC 307"
+INC-01444,The victim was attacked with a sharp weapon.,"IPC 392, IPC 307"
+INC-01445,A robbery was carried out at the local bank.,IPC 498A
+INC-01446,A person was grievously injured in a fight.,IPC 307
+INC-01447,An attempt to murder was thwarted by the police.,"IPC 304, IPC 392"
+INC-01448,A robbery was carried out at the local bank.,"IPC 323, IPC 307"
+INC-01449,A man was caught cheating someone in a business deal.,"IPC 420, IPC 307, IPC 324"
+INC-01450,A person was grievously injured in a fight.,"IPC 324, IPC 302, IPC 304"
+INC-01451,A man was caught cheating someone in a business deal.,"IPC 307, IPC 304"
+INC-01452,A car was stolen from the parking lot.,IPC 302
+INC-01453,Domestic violence case reported by the wife.,"IPC 325, IPC 354, IPC 420"
+INC-01454,Domestic violence case reported by the wife.,"IPC 307, IPC 324, IPC 354"
+INC-01455,Domestic violence case reported by the wife.,"IPC 379, IPC 354, IPC 307"
+INC-01456,Domestic violence case reported by the wife.,"IPC 302, IPC 392, IPC 354"
+INC-01457,A car was stolen from the parking lot.,IPC 307
+INC-01458,A robbery was carried out at the local bank.,"IPC 498A, IPC 379"
+INC-01459,A man was caught cheating someone in a business deal.,IPC 392
+INC-01460,The victim was attacked with a sharp weapon.,"IPC 498A, IPC 324"
+INC-01461,The assailant assaulted a woman in the market.,IPC 324
+INC-01462,Hurt caused during a heated altercation.,"IPC 325, IPC 354, IPC 304"
+INC-01463,A person was murdered in broad daylight.,"IPC 498A, IPC 392"
+INC-01464,The assailant assaulted a woman in the market.,IPC 304
+INC-01465,A person was murdered in broad daylight.,"IPC 307, IPC 354, IPC 325"
+INC-01466,An attempt to murder was thwarted by the police.,"IPC 379, IPC 420"
+INC-01467,A car was stolen from the parking lot.,"IPC 420, IPC 324"
+INC-01468,A robbery was carried out at the local bank.,IPC 392
+INC-01469,A person was murdered in broad daylight.,"IPC 307, IPC 354"
+INC-01470,The victim was attacked with a sharp weapon.,"IPC 379, IPC 325"
+INC-01471,An attempt to murder was thwarted by the police.,IPC 392
+INC-01472,A person was murdered in broad daylight.,IPC 379
+INC-01473,A person was grievously injured in a fight.,IPC 325
+INC-01474,A person was murdered in broad daylight.,"IPC 420, IPC 323"
+INC-01475,An attempt to murder was thwarted by the police.,IPC 325
+INC-01476,Hurt caused during a heated altercation.,IPC 498A
+INC-01477,The assailant assaulted a woman in the market.,IPC 324
+INC-01478,A robbery was carried out at the local bank.,"IPC 302, IPC 304, IPC 498A"
+INC-01479,A car was stolen from the parking lot.,"IPC 392, IPC 325"
+INC-01480,A man was caught cheating someone in a business deal.,"IPC 325, IPC 392, IPC 324"
+INC-01481,A man was caught cheating someone in a business deal.,"IPC 354, IPC 392"
+INC-01482,A car was stolen from the parking lot.,"IPC 304, IPC 498A"
+INC-01483,An attempt to murder was thwarted by the police.,"IPC 379, IPC 420"
+INC-01484,Domestic violence case reported by the wife.,"IPC 323, IPC 307"
+INC-01485,A man was caught cheating someone in a business deal.,IPC 323
+INC-01486,The assailant assaulted a woman in the market.,"IPC 304, IPC 354"
+INC-01487,An attempt to murder was thwarted by the police.,"IPC 302, IPC 420"
+INC-01488,A car was stolen from the parking lot.,"IPC 354, IPC 379"
+INC-01489,A man was caught cheating someone in a business deal.,"IPC 420, IPC 307, IPC 498A"
+INC-01490,A car was stolen from the parking lot.,"IPC 392, IPC 302, IPC 379"
+INC-01491,The victim was attacked with a sharp weapon.,"IPC 420, IPC 307, IPC 379"
+INC-01492,A man was caught cheating someone in a business deal.,IPC 498A
+INC-01493,A man was caught cheating someone in a business deal.,IPC 307
+INC-01494,A person was grievously injured in a fight.,IPC 323
+INC-01495,Hurt caused during a heated altercation.,"IPC 379, IPC 420, IPC 304"
+INC-01496,A robbery was carried out at the local bank.,IPC 392
+INC-01497,Hurt caused during a heated altercation.,"IPC 392, IPC 304"
+INC-01498,A person was grievously injured in a fight.,"IPC 323, IPC 498A"
+INC-01499,The victim was attacked with a sharp weapon.,IPC 498A
+INC-01500,Hurt caused during a heated altercation.,"IPC 302, IPC 379"
+INC-01501,Hurt caused during a heated altercation.,IPC 324
+INC-01502,An attempt to murder was thwarted by the police.,"IPC 302, IPC 498A, IPC 354"
+INC-01503,A car was stolen from the parking lot.,"IPC 420, IPC 379"
+INC-01504,A man was caught cheating someone in a business deal.,"IPC 307, IPC 420, IPC 498A"
+INC-01505,Domestic violence case reported by the wife.,"IPC 302, IPC 323, IPC 307"
+INC-01506,Domestic violence case reported by the wife.,"IPC 302, IPC 392"
+INC-01507,The victim was attacked with a sharp weapon.,"IPC 392, IPC 379"
+INC-01508,A person was grievously injured in a fight.,"IPC 420, IPC 325"
+INC-01509,A person was murdered in broad daylight.,"IPC 354, IPC 392"
+INC-01510,Hurt caused during a heated altercation.,IPC 354
+INC-01511,A person was murdered in broad daylight.,"IPC 354, IPC 324"
+INC-01512,Hurt caused during a heated altercation.,IPC 302
+INC-01513,A man was caught cheating someone in a business deal.,"IPC 392, IPC 304"
+INC-01514,A person was murdered in broad daylight.,"IPC 304, IPC 498A"
+INC-01515,A person was grievously injured in a fight.,"IPC 325, IPC 324, IPC 379"
+INC-01516,The victim was attacked with a sharp weapon.,"IPC 498A, IPC 379"
+INC-01517,A car was stolen from the parking lot.,"IPC 392, IPC 324, IPC 302"
+INC-01518,A car was stolen from the parking lot.,"IPC 304, IPC 379"
+INC-01519,Hurt caused during a heated altercation.,"IPC 307, IPC 392"
+INC-01520,The victim was attacked with a sharp weapon.,"IPC 323, IPC 392"
+INC-01521,Domestic violence case reported by the wife.,"IPC 498A, IPC 354"
+INC-01522,A car was stolen from the parking lot.,"IPC 323, IPC 325, IPC 307"
+INC-01523,A robbery was carried out at the local bank.,"IPC 379, IPC 324, IPC 420"
+INC-01524,The assailant assaulted a woman in the market.,"IPC 420, IPC 392"
+INC-01525,A robbery was carried out at the local bank.,"IPC 302, IPC 325, IPC 498A"
+INC-01526,The assailant assaulted a woman in the market.,"IPC 307, IPC 498A"
+INC-01527,The assailant assaulted a woman in the market.,"IPC 307, IPC 498A, IPC 302"
+INC-01528,A person was grievously injured in a fight.,"IPC 392, IPC 354, IPC 302"
+INC-01529,A car was stolen from the parking lot.,"IPC 323, IPC 304, IPC 379"
+INC-01530,The assailant assaulted a woman in the market.,IPC 392
+INC-01531,A man was caught cheating someone in a business deal.,"IPC 304, IPC 307, IPC 392"
+INC-01532,A person was murdered in broad daylight.,IPC 324
+INC-01533,A person was grievously injured in a fight.,IPC 420
+INC-01534,A person was grievously injured in a fight.,"IPC 307, IPC 379"
+INC-01535,An attempt to murder was thwarted by the police.,IPC 379
+INC-01536,A robbery was carried out at the local bank.,"IPC 420, IPC 304, IPC 307"
+INC-01537,A person was murdered in broad daylight.,"IPC 302, IPC 392"
+INC-01538,The victim was attacked with a sharp weapon.,IPC 324
+INC-01539,A robbery was carried out at the local bank.,"IPC 420, IPC 323, IPC 307"
+INC-01540,Hurt caused during a heated altercation.,"IPC 324, IPC 354"
+INC-01541,An attempt to murder was thwarted by the police.,"IPC 498A, IPC 307, IPC 354"
+INC-01542,An attempt to murder was thwarted by the police.,"IPC 323, IPC 354"
+INC-01543,The victim was attacked with a sharp weapon.,"IPC 392, IPC 354"
+INC-01544,A person was grievously injured in a fight.,IPC 323
+INC-01545,A person was murdered in broad daylight.,IPC 354
+INC-01546,A man was caught cheating someone in a business deal.,"IPC 498A, IPC 392, IPC 325"
+INC-01547,A person was murdered in broad daylight.,IPC 324
+INC-01548,An attempt to murder was thwarted by the police.,"IPC 302, IPC 304"
+INC-01549,Hurt caused during a heated altercation.,IPC 498A
+INC-01550,A person was grievously injured in a fight.,"IPC 420, IPC 307"
+INC-01551,The assailant assaulted a woman in the market.,"IPC 354, IPC 323"
+INC-01552,The victim was attacked with a sharp weapon.,"IPC 324, IPC 304"
+INC-01553,A car was stolen from the parking lot.,"IPC 379, IPC 304, IPC 307"
+INC-01554,An attempt to murder was thwarted by the police.,IPC 392
+INC-01555,A person was grievously injured in a fight.,IPC 302
+INC-01556,Hurt caused during a heated altercation.,IPC 307
+INC-01557,The assailant assaulted a woman in the market.,IPC 354
+INC-01558,The assailant assaulted a woman in the market.,"IPC 324, IPC 379"
+INC-01559,Hurt caused during a heated altercation.,IPC 354
+INC-01560,A person was grievously injured in a fight.,IPC 323
+INC-01561,Domestic violence case reported by the wife.,IPC 304
+INC-01562,A person was grievously injured in a fight.,IPC 498A
+INC-01563,The assailant assaulted a woman in the market.,"IPC 354, IPC 307"
+INC-01564,The assailant assaulted a woman in the market.,"IPC 324, IPC 304"
+INC-01565,The victim was attacked with a sharp weapon.,IPC 498A
+INC-01566,Domestic violence case reported by the wife.,"IPC 354, IPC 379"
+INC-01567,A man was caught cheating someone in a business deal.,"IPC 354, IPC 323, IPC 324"
+INC-01568,A person was grievously injured in a fight.,"IPC 379, IPC 498A"
+INC-01569,A man was caught cheating someone in a business deal.,IPC 379
+INC-01570,A person was murdered in broad daylight.,IPC 304
+INC-01571,The assailant assaulted a woman in the market.,"IPC 379, IPC 323, IPC 354"
+INC-01572,A car was stolen from the parking lot.,IPC 392
+INC-01573,A person was grievously injured in a fight.,"IPC 392, IPC 354"
+INC-01574,A man was caught cheating someone in a business deal.,"IPC 304, IPC 324"
+INC-01575,A car was stolen from the parking lot.,"IPC 304, IPC 307"
+INC-01576,A person was grievously injured in a fight.,"IPC 379, IPC 324"
+INC-01577,Hurt caused during a heated altercation.,IPC 304
+INC-01578,A person was grievously injured in a fight.,"IPC 302, IPC 392, IPC 354"
+INC-01579,Hurt caused during a heated altercation.,IPC 302
+INC-01580,A man was caught cheating someone in a business deal.,IPC 307
+INC-01581,A man was caught cheating someone in a business deal.,"IPC 324, IPC 420, IPC 304"
+INC-01582,Domestic violence case reported by the wife.,"IPC 302, IPC 379"
+INC-01583,A person was grievously injured in a fight.,IPC 302
+INC-01584,A robbery was carried out at the local bank.,"IPC 307, IPC 324, IPC 304"
+INC-01585,A robbery was carried out at the local bank.,IPC 323
+INC-01586,A robbery was carried out at the local bank.,IPC 354
+INC-01587,A person was murdered in broad daylight.,"IPC 420, IPC 307"
+INC-01588,A man was caught cheating someone in a business deal.,IPC 324
+INC-01589,A robbery was carried out at the local bank.,"IPC 324, IPC 392, IPC 379"
+INC-01590,An attempt to murder was thwarted by the police.,"IPC 379, IPC 420"
+INC-01591,A person was murdered in broad daylight.,IPC 307
+INC-01592,A person was murdered in broad daylight.,IPC 498A
+INC-01593,A man was caught cheating someone in a business deal.,IPC 379
+INC-01594,The assailant assaulted a woman in the market.,"IPC 354, IPC 379, IPC 304"
+INC-01595,A robbery was carried out at the local bank.,"IPC 379, IPC 354"
+INC-01596,A man was caught cheating someone in a business deal.,IPC 302
+INC-01597,Hurt caused during a heated altercation.,"IPC 354, IPC 324, IPC 392"
+INC-01598,Domestic violence case reported by the wife.,IPC 304
+INC-01599,An attempt to murder was thwarted by the police.,"IPC 304, IPC 302"
+INC-01600,A person was murdered in broad daylight.,IPC 392
+INC-01601,A robbery was carried out at the local bank.,IPC 324
+INC-01602,An attempt to murder was thwarted by the police.,"IPC 325, IPC 379, IPC 498A"
+INC-01603,An attempt to murder was thwarted by the police.,"IPC 307, IPC 498A"
+INC-01604,The victim was attacked with a sharp weapon.,"IPC 379, IPC 498A, IPC 420"
+INC-01605,A man was caught cheating someone in a business deal.,"IPC 354, IPC 307"
+INC-01606,The victim was attacked with a sharp weapon.,"IPC 498A, IPC 324, IPC 307"
+INC-01607,An attempt to murder was thwarted by the police.,"IPC 307, IPC 324, IPC 392"
+INC-01608,Domestic violence case reported by the wife.,IPC 392
+INC-01609,An attempt to murder was thwarted by the police.,IPC 323
+INC-01610,An attempt to murder was thwarted by the police.,"IPC 420, IPC 324"
+INC-01611,Hurt caused during a heated altercation.,"IPC 304, IPC 379, IPC 324"
+INC-01612,Hurt caused during a heated altercation.,"IPC 354, IPC 324"
+INC-01613,An attempt to murder was thwarted by the police.,"IPC 302, IPC 307"
+INC-01614,An attempt to murder was thwarted by the police.,IPC 325
+INC-01615,The victim was attacked with a sharp weapon.,"IPC 307, IPC 498A"
+INC-01616,A person was grievously injured in a fight.,IPC 302
+INC-01617,The victim was attacked with a sharp weapon.,"IPC 304, IPC 379, IPC 354"
+INC-01618,A person was murdered in broad daylight.,"IPC 324, IPC 304"
+INC-01619,Domestic violence case reported by the wife.,"IPC 307, IPC 354"
+INC-01620,A person was grievously injured in a fight.,IPC 392
+INC-01621,A man was caught cheating someone in a business deal.,"IPC 379, IPC 498A"
+INC-01622,A person was grievously injured in a fight.,"IPC 307, IPC 324, IPC 392"
+INC-01623,The assailant assaulted a woman in the market.,"IPC 420, IPC 379"
+INC-01624,The assailant assaulted a woman in the market.,IPC 354
+INC-01625,A robbery was carried out at the local bank.,IPC 304
+INC-01626,A car was stolen from the parking lot.,IPC 498A
+INC-01627,A person was grievously injured in a fight.,"IPC 307, IPC 304, IPC 354"
+INC-01628,A person was murdered in broad daylight.,"IPC 379, IPC 392"
+INC-01629,Hurt caused during a heated altercation.,IPC 379
+INC-01630,A person was murdered in broad daylight.,IPC 420
+INC-01631,A person was murdered in broad daylight.,"IPC 498A, IPC 379, IPC 354"
+INC-01632,A car was stolen from the parking lot.,"IPC 379, IPC 420"
+INC-01633,Hurt caused during a heated altercation.,"IPC 307, IPC 498A"
+INC-01634,An attempt to murder was thwarted by the police.,"IPC 302, IPC 307, IPC 498A"
+INC-01635,The victim was attacked with a sharp weapon.,"IPC 302, IPC 324, IPC 498A"
+INC-01636,Domestic violence case reported by the wife.,"IPC 420, IPC 302"
+INC-01637,The victim was attacked with a sharp weapon.,IPC 325
+INC-01638,A robbery was carried out at the local bank.,"IPC 379, IPC 420, IPC 307"
+INC-01639,A car was stolen from the parking lot.,"IPC 324, IPC 354, IPC 302"
+INC-01640,A person was murdered in broad daylight.,"IPC 323, IPC 324"
+INC-01641,A man was caught cheating someone in a business deal.,"IPC 325, IPC 302, IPC 307"
+INC-01642,The assailant assaulted a woman in the market.,"IPC 354, IPC 379, IPC 420"
+INC-01643,The assailant assaulted a woman in the market.,IPC 324
+INC-01644,A robbery was carried out at the local bank.,"IPC 392, IPC 302"
+INC-01645,A person was murdered in broad daylight.,"IPC 307, IPC 354"
+INC-01646,The victim was attacked with a sharp weapon.,"IPC 307, IPC 324, IPC 304"
+INC-01647,Domestic violence case reported by the wife.,"IPC 354, IPC 325, IPC 324"
+INC-01648,The assailant assaulted a woman in the market.,"IPC 302, IPC 379, IPC 420"
+INC-01649,A man was caught cheating someone in a business deal.,"IPC 392, IPC 302, IPC 325"
+INC-01650,A robbery was carried out at the local bank.,IPC 323
+INC-01651,The assailant assaulted a woman in the market.,"IPC 379, IPC 324, IPC 302"
+INC-01652,Hurt caused during a heated altercation.,IPC 324
+INC-01653,A robbery was carried out at the local bank.,"IPC 498A, IPC 420"
+INC-01654,Hurt caused during a heated altercation.,"IPC 498A, IPC 354"
+INC-01655,A man was caught cheating someone in a business deal.,"IPC 325, IPC 354"
+INC-01656,A person was grievously injured in a fight.,IPC 323
+INC-01657,A man was caught cheating someone in a business deal.,"IPC 498A, IPC 324, IPC 420"
+INC-01658,Hurt caused during a heated altercation.,IPC 392
+INC-01659,Domestic violence case reported by the wife.,IPC 324
+INC-01660,A person was grievously injured in a fight.,"IPC 307, IPC 354"
+INC-01661,A car was stolen from the parking lot.,IPC 354
+INC-01662,The victim was attacked with a sharp weapon.,IPC 325
+INC-01663,A person was grievously injured in a fight.,"IPC 325, IPC 307, IPC 420"
+INC-01664,Hurt caused during a heated altercation.,IPC 302
+INC-01665,A robbery was carried out at the local bank.,"IPC 323, IPC 304, IPC 420"
+INC-01666,Domestic violence case reported by the wife.,"IPC 302, IPC 392"
+INC-01667,The victim was attacked with a sharp weapon.,"IPC 325, IPC 307, IPC 354"
+INC-01668,A person was murdered in broad daylight.,IPC 392
+INC-01669,A person was grievously injured in a fight.,"IPC 307, IPC 354"
+INC-01670,A man was caught cheating someone in a business deal.,"IPC 307, IPC 379, IPC 323"
+INC-01671,Hurt caused during a heated altercation.,IPC 304
+INC-01672,A person was grievously injured in a fight.,"IPC 379, IPC 324, IPC 304"
+INC-01673,An attempt to murder was thwarted by the police.,IPC 307
+INC-01674,The victim was attacked with a sharp weapon.,"IPC 420, IPC 498A, IPC 302"
+INC-01675,Domestic violence case reported by the wife.,IPC 323
+INC-01676,A man was caught cheating someone in a business deal.,IPC 302
+INC-01677,The victim was attacked with a sharp weapon.,"IPC 302, IPC 420, IPC 304"
+INC-01678,Domestic violence case reported by the wife.,IPC 354
+INC-01679,The victim was attacked with a sharp weapon.,"IPC 323, IPC 302, IPC 420"
+INC-01680,An attempt to murder was thwarted by the police.,"IPC 304, IPC 323, IPC 392"
+INC-01681,Domestic violence case reported by the wife.,IPC 325
+INC-01682,An attempt to murder was thwarted by the police.,"IPC 307, IPC 302, IPC 420"
+INC-01683,A person was murdered in broad daylight.,IPC 307
+INC-01684,The assailant assaulted a woman in the market.,"IPC 379, IPC 354, IPC 498A"
+INC-01685,Domestic violence case reported by the wife.,"IPC 304, IPC 323"
+INC-01686,The assailant assaulted a woman in the market.,"IPC 420, IPC 354"
+INC-01687,An attempt to murder was thwarted by the police.,"IPC 325, IPC 323, IPC 420"
+INC-01688,A person was murdered in broad daylight.,IPC 420
+INC-01689,A man was caught cheating someone in a business deal.,"IPC 325, IPC 323"
+INC-01690,A person was murdered in broad daylight.,"IPC 325, IPC 323"
+INC-01691,A person was grievously injured in a fight.,IPC 420
+INC-01692,A car was stolen from the parking lot.,IPC 307
+INC-01693,The assailant assaulted a woman in the market.,"IPC 323, IPC 379"
+INC-01694,Domestic violence case reported by the wife.,"IPC 498A, IPC 325"
+INC-01695,A car was stolen from the parking lot.,"IPC 323, IPC 302, IPC 379"
+INC-01696,An attempt to murder was thwarted by the police.,"IPC 302, IPC 304, IPC 354"
+INC-01697,A robbery was carried out at the local bank.,IPC 379
+INC-01698,A person was grievously injured in a fight.,"IPC 307, IPC 323"
+INC-01699,A person was grievously injured in a fight.,"IPC 392, IPC 420"
+INC-01700,The victim was attacked with a sharp weapon.,IPC 325
+INC-01701,The victim was attacked with a sharp weapon.,"IPC 498A, IPC 324"
+INC-01702,Domestic violence case reported by the wife.,IPC 304
+INC-01703,A car was stolen from the parking lot.,IPC 325
+INC-01704,Hurt caused during a heated altercation.,IPC 379
+INC-01705,The victim was attacked with a sharp weapon.,IPC 304
+INC-01706,The assailant assaulted a woman in the market.,"IPC 304, IPC 307, IPC 323"
+INC-01707,A person was grievously injured in a fight.,"IPC 354, IPC 392, IPC 323"
+INC-01708,A person was grievously injured in a fight.,IPC 323
+INC-01709,Domestic violence case reported by the wife.,"IPC 302, IPC 325, IPC 420"
+INC-01710,A person was grievously injured in a fight.,"IPC 379, IPC 323, IPC 304"
+INC-01711,A robbery was carried out at the local bank.,"IPC 392, IPC 498A, IPC 304"
+INC-01712,The assailant assaulted a woman in the market.,"IPC 323, IPC 324"
+INC-01713,Domestic violence case reported by the wife.,"IPC 302, IPC 323, IPC 304"
+INC-01714,Hurt caused during a heated altercation.,IPC 324
+INC-01715,The victim was attacked with a sharp weapon.,"IPC 302, IPC 304"
+INC-01716,The victim was attacked with a sharp weapon.,"IPC 323, IPC 354"
+INC-01717,Hurt caused during a heated altercation.,IPC 354
+INC-01718,A person was murdered in broad daylight.,"IPC 324, IPC 307, IPC 323"
+INC-01719,Domestic violence case reported by the wife.,"IPC 420, IPC 354"
+INC-01720,A person was murdered in broad daylight.,"IPC 379, IPC 324, IPC 325"
+INC-01721,Domestic violence case reported by the wife.,"IPC 379, IPC 302, IPC 325"
+INC-01722,A person was grievously injured in a fight.,IPC 325
+INC-01723,A person was murdered in broad daylight.,"IPC 354, IPC 420"
+INC-01724,A person was murdered in broad daylight.,"IPC 302, IPC 354, IPC 379"
+INC-01725,A person was murdered in broad daylight.,IPC 420
+INC-01726,The assailant assaulted a woman in the market.,"IPC 325, IPC 304"
+INC-01727,A man was caught cheating someone in a business deal.,"IPC 324, IPC 304, IPC 302"
+INC-01728,A car was stolen from the parking lot.,"IPC 304, IPC 354"
+INC-01729,Domestic violence case reported by the wife.,"IPC 302, IPC 498A"
+INC-01730,Domestic violence case reported by the wife.,"IPC 379, IPC 354, IPC 304"
+INC-01731,The victim was attacked with a sharp weapon.,IPC 307
+INC-01732,An attempt to murder was thwarted by the police.,"IPC 325, IPC 324, IPC 354"
+INC-01733,Domestic violence case reported by the wife.,"IPC 307, IPC 324, IPC 392"
+INC-01734,The assailant assaulted a woman in the market.,IPC 304
+INC-01735,A person was grievously injured in a fight.,IPC 498A
+INC-01736,The victim was attacked with a sharp weapon.,"IPC 354, IPC 420, IPC 379"
+INC-01737,A car was stolen from the parking lot.,IPC 354
+INC-01738,An attempt to murder was thwarted by the police.,"IPC 323, IPC 392, IPC 379"
+INC-01739,A robbery was carried out at the local bank.,IPC 304
+INC-01740,The victim was attacked with a sharp weapon.,"IPC 302, IPC 324, IPC 354"
+INC-01741,A person was grievously injured in a fight.,"IPC 420, IPC 498A, IPC 323"
+INC-01742,Domestic violence case reported by the wife.,"IPC 323, IPC 420"
+INC-01743,An attempt to murder was thwarted by the police.,IPC 323
+INC-01744,Domestic violence case reported by the wife.,"IPC 420, IPC 307"
+INC-01745,The assailant assaulted a woman in the market.,"IPC 420, IPC 498A, IPC 325"
+INC-01746,A person was grievously injured in a fight.,"IPC 302, IPC 379, IPC 354"
+INC-01747,The victim was attacked with a sharp weapon.,"IPC 324, IPC 420"
+INC-01748,Hurt caused during a heated altercation.,"IPC 304, IPC 323"
+INC-01749,A car was stolen from the parking lot.,IPC 325
+INC-01750,A robbery was carried out at the local bank.,IPC 304
+INC-01751,The victim was attacked with a sharp weapon.,IPC 354
+INC-01752,A robbery was carried out at the local bank.,"IPC 302, IPC 304"
+INC-01753,The assailant assaulted a woman in the market.,"IPC 302, IPC 498A"
+INC-01754,A person was grievously injured in a fight.,"IPC 420, IPC 307"
+INC-01755,A man was caught cheating someone in a business deal.,IPC 392
+INC-01756,The assailant assaulted a woman in the market.,"IPC 354, IPC 379, IPC 325"
+INC-01757,Hurt caused during a heated altercation.,IPC 498A
+INC-01758,The assailant assaulted a woman in the market.,"IPC 420, IPC 498A, IPC 354"
+INC-01759,A man was caught cheating someone in a business deal.,"IPC 392, IPC 325"
+INC-01760,An attempt to murder was thwarted by the police.,"IPC 324, IPC 323, IPC 379"
+INC-01761,A person was murdered in broad daylight.,"IPC 420, IPC 302, IPC 498A"
+INC-01762,A robbery was carried out at the local bank.,IPC 323
+INC-01763,An attempt to murder was thwarted by the police.,"IPC 420, IPC 325, IPC 307"
+INC-01764,A person was grievously injured in a fight.,IPC 420
+INC-01765,A man was caught cheating someone in a business deal.,IPC 325
+INC-01766,An attempt to murder was thwarted by the police.,"IPC 420, IPC 325"
+INC-01767,Domestic violence case reported by the wife.,IPC 392
+INC-01768,A person was murdered in broad daylight.,"IPC 420, IPC 354, IPC 379"
+INC-01769,A person was grievously injured in a fight.,"IPC 323, IPC 307, IPC 354"
+INC-01770,A person was grievously injured in a fight.,"IPC 302, IPC 304, IPC 325"
+INC-01771,A person was murdered in broad daylight.,IPC 354
+INC-01772,The victim was attacked with a sharp weapon.,"IPC 354, IPC 498A, IPC 379"
+INC-01773,The assailant assaulted a woman in the market.,IPC 307
+INC-01774,A car was stolen from the parking lot.,"IPC 302, IPC 324, IPC 379"
+INC-01775,The assailant assaulted a woman in the market.,"IPC 392, IPC 379, IPC 302"
+INC-01776,A person was grievously injured in a fight.,"IPC 324, IPC 302"
+INC-01777,Hurt caused during a heated altercation.,IPC 324
+INC-01778,Hurt caused during a heated altercation.,"IPC 324, IPC 302, IPC 379"
+INC-01779,Domestic violence case reported by the wife.,"IPC 307, IPC 324"
+INC-01780,Hurt caused during a heated altercation.,"IPC 379, IPC 354"
+INC-01781,The assailant assaulted a woman in the market.,IPC 420
+INC-01782,Hurt caused during a heated altercation.,"IPC 302, IPC 325"
+INC-01783,The assailant assaulted a woman in the market.,"IPC 420, IPC 392"
+INC-01784,Domestic violence case reported by the wife.,IPC 392
+INC-01785,Hurt caused during a heated altercation.,"IPC 324, IPC 379, IPC 307"
+INC-01786,A man was caught cheating someone in a business deal.,IPC 498A
+INC-01787,Domestic violence case reported by the wife.,"IPC 324, IPC 379, IPC 307"
+INC-01788,A person was grievously injured in a fight.,IPC 302
+INC-01789,Hurt caused during a heated altercation.,"IPC 379, IPC 392"
+INC-01790,A man was caught cheating someone in a business deal.,IPC 323
+INC-01791,An attempt to murder was thwarted by the police.,IPC 302
+INC-01792,Hurt caused during a heated altercation.,"IPC 498A, IPC 323, IPC 324"
+INC-01793,A person was grievously injured in a fight.,"IPC 307, IPC 379"
+INC-01794,Domestic violence case reported by the wife.,"IPC 307, IPC 420, IPC 324"
+INC-01795,A car was stolen from the parking lot.,"IPC 392, IPC 325, IPC 420"
+INC-01796,A robbery was carried out at the local bank.,"IPC 392, IPC 498A"
+INC-01797,A man was caught cheating someone in a business deal.,IPC 324
+INC-01798,The victim was attacked with a sharp weapon.,"IPC 420, IPC 498A"
+INC-01799,A car was stolen from the parking lot.,IPC 304
+INC-01800,A man was caught cheating someone in a business deal.,IPC 325
+INC-01801,A man was caught cheating someone in a business deal.,"IPC 392, IPC 379"
+INC-01802,A car was stolen from the parking lot.,IPC 379
+INC-01803,Hurt caused during a heated altercation.,"IPC 304, IPC 323"
+INC-01804,The victim was attacked with a sharp weapon.,"IPC 420, IPC 498A, IPC 304"
+INC-01805,A car was stolen from the parking lot.,IPC 324
+INC-01806,A person was murdered in broad daylight.,"IPC 379, IPC 302"
+INC-01807,Hurt caused during a heated altercation.,IPC 498A
+INC-01808,The victim was attacked with a sharp weapon.,"IPC 323, IPC 354"
+INC-01809,Domestic violence case reported by the wife.,IPC 304
+INC-01810,A person was grievously injured in a fight.,"IPC 325, IPC 302, IPC 354"
+INC-01811,An attempt to murder was thwarted by the police.,IPC 498A
+INC-01812,A man was caught cheating someone in a business deal.,"IPC 302, IPC 324, IPC 354"
+INC-01813,The victim was attacked with a sharp weapon.,IPC 420
+INC-01814,A man was caught cheating someone in a business deal.,"IPC 420, IPC 379, IPC 307"
+INC-01815,A robbery was carried out at the local bank.,"IPC 498A, IPC 307, IPC 323"
+INC-01816,Hurt caused during a heated altercation.,"IPC 307, IPC 325"
+INC-01817,A robbery was carried out at the local bank.,"IPC 302, IPC 392, IPC 324"
+INC-01818,An attempt to murder was thwarted by the police.,IPC 324
+INC-01819,A robbery was carried out at the local bank.,"IPC 392, IPC 323, IPC 302"
+INC-01820,The assailant assaulted a woman in the market.,"IPC 498A, IPC 379"
+INC-01821,The victim was attacked with a sharp weapon.,IPC 302
+INC-01822,The assailant assaulted a woman in the market.,"IPC 420, IPC 324, IPC 302"
+INC-01823,The victim was attacked with a sharp weapon.,IPC 307
+INC-01824,Domestic violence case reported by the wife.,"IPC 325, IPC 354, IPC 420"
+INC-01825,A robbery was carried out at the local bank.,"IPC 354, IPC 302"
+INC-01826,The assailant assaulted a woman in the market.,IPC 324
+INC-01827,Hurt caused during a heated altercation.,IPC 302
+INC-01828,The victim was attacked with a sharp weapon.,"IPC 325, IPC 354"
+INC-01829,A robbery was carried out at the local bank.,IPC 379
+INC-01830,A car was stolen from the parking lot.,IPC 379
+INC-01831,A person was grievously injured in a fight.,IPC 498A
+INC-01832,The assailant assaulted a woman in the market.,"IPC 325, IPC 307"
+INC-01833,Domestic violence case reported by the wife.,"IPC 307, IPC 354, IPC 392"
+INC-01834,Hurt caused during a heated altercation.,"IPC 323, IPC 302"
+INC-01835,A man was caught cheating someone in a business deal.,"IPC 379, IPC 302"
+INC-01836,A robbery was carried out at the local bank.,"IPC 323, IPC 420, IPC 354"
+INC-01837,Hurt caused during a heated altercation.,IPC 304
+INC-01838,Hurt caused during a heated altercation.,"IPC 498A, IPC 354"
+INC-01839,A robbery was carried out at the local bank.,"IPC 379, IPC 392, IPC 325"
+INC-01840,An attempt to murder was thwarted by the police.,"IPC 307, IPC 420"
+INC-01841,A person was grievously injured in a fight.,IPC 379
+INC-01842,A person was grievously injured in a fight.,"IPC 302, IPC 498A, IPC 392"
+INC-01843,The assailant assaulted a woman in the market.,IPC 498A
+INC-01844,Hurt caused during a heated altercation.,"IPC 324, IPC 379, IPC 304"
+INC-01845,A person was grievously injured in a fight.,"IPC 304, IPC 307"
+INC-01846,A car was stolen from the parking lot.,"IPC 325, IPC 392"
+INC-01847,Hurt caused during a heated altercation.,"IPC 379, IPC 392, IPC 323"
+INC-01848,Hurt caused during a heated altercation.,"IPC 324, IPC 307, IPC 420"
+INC-01849,An attempt to murder was thwarted by the police.,"IPC 324, IPC 420"
+INC-01850,An attempt to murder was thwarted by the police.,IPC 498A
+INC-01851,A person was murdered in broad daylight.,IPC 325
+INC-01852,A man was caught cheating someone in a business deal.,"IPC 392, IPC 323, IPC 302"
+INC-01853,Domestic violence case reported by the wife.,IPC 325
+INC-01854,The victim was attacked with a sharp weapon.,IPC 323
+INC-01855,Hurt caused during a heated altercation.,"IPC 379, IPC 304, IPC 324"
+INC-01856,The assailant assaulted a woman in the market.,"IPC 324, IPC 379, IPC 304"
+INC-01857,The assailant assaulted a woman in the market.,"IPC 307, IPC 302, IPC 354"
+INC-01858,A person was murdered in broad daylight.,"IPC 392, IPC 302"
+INC-01859,A person was grievously injured in a fight.,"IPC 379, IPC 323"
+INC-01860,A robbery was carried out at the local bank.,IPC 420
+INC-01861,An attempt to murder was thwarted by the police.,"IPC 324, IPC 379"
+INC-01862,A man was caught cheating someone in a business deal.,"IPC 379, IPC 324, IPC 498A"
+INC-01863,An attempt to murder was thwarted by the police.,"IPC 324, IPC 307, IPC 302"
+INC-01864,The assailant assaulted a woman in the market.,"IPC 498A, IPC 325, IPC 379"
+INC-01865,A person was murdered in broad daylight.,"IPC 354, IPC 324"
+INC-01866,An attempt to murder was thwarted by the police.,IPC 354
+INC-01867,A car was stolen from the parking lot.,"IPC 304, IPC 325, IPC 307"
+INC-01868,The victim was attacked with a sharp weapon.,IPC 354
+INC-01869,An attempt to murder was thwarted by the police.,IPC 304
+INC-01870,An attempt to murder was thwarted by the police.,"IPC 307, IPC 302, IPC 392"
+INC-01871,A man was caught cheating someone in a business deal.,IPC 354
+INC-01872,A car was stolen from the parking lot.,"IPC 354, IPC 307"
+INC-01873,The victim was attacked with a sharp weapon.,"IPC 498A, IPC 420, IPC 304"
+INC-01874,A car was stolen from the parking lot.,IPC 392
+INC-01875,A person was murdered in broad daylight.,"IPC 354, IPC 325, IPC 379"
+INC-01876,A person was grievously injured in a fight.,IPC 420
+INC-01877,Hurt caused during a heated altercation.,"IPC 304, IPC 324, IPC 420"
+INC-01878,The victim was attacked with a sharp weapon.,"IPC 379, IPC 325, IPC 498A"
+INC-01879,A person was murdered in broad daylight.,"IPC 392, IPC 325"
+INC-01880,A man was caught cheating someone in a business deal.,"IPC 392, IPC 324, IPC 354"
+INC-01881,A person was murdered in broad daylight.,IPC 420
+INC-01882,Domestic violence case reported by the wife.,"IPC 324, IPC 498A"
+INC-01883,A man was caught cheating someone in a business deal.,"IPC 307, IPC 379, IPC 304"
+INC-01884,An attempt to murder was thwarted by the police.,"IPC 498A, IPC 325, IPC 379"
+INC-01885,The victim was attacked with a sharp weapon.,"IPC 302, IPC 325"
+INC-01886,A person was murdered in broad daylight.,"IPC 379, IPC 302, IPC 354"
+INC-01887,The assailant assaulted a woman in the market.,"IPC 304, IPC 354"
+INC-01888,The assailant assaulted a woman in the market.,"IPC 324, IPC 302"
+INC-01889,An attempt to murder was thwarted by the police.,"IPC 498A, IPC 324"
+INC-01890,Hurt caused during a heated altercation.,"IPC 304, IPC 392"
+INC-01891,The victim was attacked with a sharp weapon.,"IPC 354, IPC 324"
+INC-01892,A person was grievously injured in a fight.,"IPC 323, IPC 304, IPC 325"
+INC-01893,The victim was attacked with a sharp weapon.,"IPC 325, IPC 323, IPC 379"
+INC-01894,A person was murdered in broad daylight.,"IPC 420, IPC 304"
+INC-01895,Domestic violence case reported by the wife.,"IPC 307, IPC 302"
+INC-01896,An attempt to murder was thwarted by the police.,IPC 325
+INC-01897,A person was grievously injured in a fight.,IPC 354
+INC-01898,A man was caught cheating someone in a business deal.,"IPC 379, IPC 498A, IPC 304"
+INC-01899,An attempt to murder was thwarted by the police.,"IPC 392, IPC 420"
+INC-01900,A car was stolen from the parking lot.,"IPC 498A, IPC 307"
+INC-01901,Hurt caused during a heated altercation.,"IPC 325, IPC 323, IPC 307"
+INC-01902,Domestic violence case reported by the wife.,"IPC 498A, IPC 354, IPC 304"
+INC-01903,The assailant assaulted a woman in the market.,IPC 307
+INC-01904,A person was grievously injured in a fight.,"IPC 323, IPC 302"
+INC-01905,A man was caught cheating someone in a business deal.,"IPC 498A, IPC 420"
+INC-01906,A robbery was carried out at the local bank.,IPC 302
+INC-01907,An attempt to murder was thwarted by the police.,"IPC 379, IPC 354"
+INC-01908,Hurt caused during a heated altercation.,"IPC 498A, IPC 323"
+INC-01909,Hurt caused during a heated altercation.,"IPC 304, IPC 307, IPC 323"
+INC-01910,An attempt to murder was thwarted by the police.,IPC 379
+INC-01911,A man was caught cheating someone in a business deal.,IPC 324
+INC-01912,The assailant assaulted a woman in the market.,"IPC 498A, IPC 325, IPC 379"
+INC-01913,A man was caught cheating someone in a business deal.,IPC 325
+INC-01914,The victim was attacked with a sharp weapon.,"IPC 324, IPC 379, IPC 323"
+INC-01915,A car was stolen from the parking lot.,"IPC 379, IPC 498A, IPC 392"
+INC-01916,A person was grievously injured in a fight.,IPC 498A
+INC-01917,The assailant assaulted a woman in the market.,IPC 324
+INC-01918,The assailant assaulted a woman in the market.,"IPC 379, IPC 325"
+INC-01919,A car was stolen from the parking lot.,"IPC 323, IPC 324"
+INC-01920,A robbery was carried out at the local bank.,"IPC 325, IPC 420, IPC 307"
+INC-01921,A person was murdered in broad daylight.,IPC 325
+INC-01922,A person was murdered in broad daylight.,"IPC 392, IPC 498A, IPC 354"
+INC-01923,A person was murdered in broad daylight.,IPC 354
+INC-01924,A robbery was carried out at the local bank.,"IPC 392, IPC 325, IPC 379"
+INC-01925,An attempt to murder was thwarted by the police.,IPC 324
+INC-01926,A person was murdered in broad daylight.,IPC 307
+INC-01927,A robbery was carried out at the local bank.,IPC 304
+INC-01928,A person was grievously injured in a fight.,IPC 304
+INC-01929,A car was stolen from the parking lot.,IPC 420
+INC-01930,A robbery was carried out at the local bank.,"IPC 323, IPC 498A, IPC 304"
+INC-01931,A man was caught cheating someone in a business deal.,IPC 307
+INC-01932,Domestic violence case reported by the wife.,"IPC 304, IPC 325, IPC 379"
+INC-01933,Domestic violence case reported by the wife.,"IPC 302, IPC 379, IPC 324"
+INC-01934,A man was caught cheating someone in a business deal.,"IPC 324, IPC 354, IPC 323"
+INC-01935,Hurt caused during a heated altercation.,IPC 304
+INC-01936,A car was stolen from the parking lot.,IPC 392
+INC-01937,A robbery was carried out at the local bank.,"IPC 323, IPC 392"
+INC-01938,A person was murdered in broad daylight.,"IPC 420, IPC 324, IPC 325"
+INC-01939,A person was murdered in broad daylight.,IPC 302
+INC-01940,Domestic violence case reported by the wife.,IPC 498A
+INC-01941,A car was stolen from the parking lot.,"IPC 325, IPC 420, IPC 498A"
+INC-01942,A robbery was carried out at the local bank.,"IPC 304, IPC 392"
+INC-01943,The assailant assaulted a woman in the market.,"IPC 392, IPC 302"
+INC-01944,A car was stolen from the parking lot.,"IPC 307, IPC 420, IPC 323"
+INC-01945,The victim was attacked with a sharp weapon.,"IPC 354, IPC 302"
+INC-01946,A car was stolen from the parking lot.,"IPC 325, IPC 304, IPC 379"
+INC-01947,A man was caught cheating someone in a business deal.,IPC 302
+INC-01948,A car was stolen from the parking lot.,"IPC 302, IPC 354, IPC 379"
+INC-01949,Hurt caused during a heated altercation.,"IPC 323, IPC 498A"
+INC-01950,Domestic violence case reported by the wife.,IPC 307
+INC-01951,An attempt to murder was thwarted by the police.,"IPC 302, IPC 307, IPC 324"
+INC-01952,A person was grievously injured in a fight.,IPC 307
+INC-01953,A robbery was carried out at the local bank.,"IPC 302, IPC 379, IPC 324"
+INC-01954,A person was murdered in broad daylight.,IPC 307
+INC-01955,A person was grievously injured in a fight.,"IPC 498A, IPC 302"
+INC-01956,A car was stolen from the parking lot.,"IPC 498A, IPC 304, IPC 379"
+INC-01957,An attempt to murder was thwarted by the police.,"IPC 304, IPC 498A, IPC 392"
+INC-01958,An attempt to murder was thwarted by the police.,"IPC 354, IPC 420, IPC 302"
+INC-01959,A person was murdered in broad daylight.,"IPC 420, IPC 354, IPC 302"
+INC-01960,Hurt caused during a heated altercation.,IPC 307
+INC-01961,The victim was attacked with a sharp weapon.,"IPC 304, IPC 302, IPC 379"
+INC-01962,The assailant assaulted a woman in the market.,"IPC 354, IPC 498A"
+INC-01963,Hurt caused during a heated altercation.,"IPC 379, IPC 354"
+INC-01964,Hurt caused during a heated altercation.,"IPC 302, IPC 379"
+INC-01965,Domestic violence case reported by the wife.,"IPC 307, IPC 323"
+INC-01966,A man was caught cheating someone in a business deal.,IPC 325
+INC-01967,A man was caught cheating someone in a business deal.,IPC 302
+INC-01968,A person was murdered in broad daylight.,"IPC 304, IPC 379"
+INC-01969,A person was murdered in broad daylight.,"IPC 354, IPC 304"
+INC-01970,The assailant assaulted a woman in the market.,"IPC 324, IPC 304"
+INC-01971,Hurt caused during a heated altercation.,"IPC 307, IPC 302, IPC 304"
+INC-01972,The assailant assaulted a woman in the market.,IPC 302
+INC-01973,A car was stolen from the parking lot.,"IPC 304, IPC 392"
+INC-01974,The assailant assaulted a woman in the market.,"IPC 498A, IPC 302, IPC 323"
+INC-01975,An attempt to murder was thwarted by the police.,"IPC 323, IPC 498A"
+INC-01976,The assailant assaulted a woman in the market.,IPC 498A
+INC-01977,A man was caught cheating someone in a business deal.,"IPC 392, IPC 420, IPC 324"
+INC-01978,Domestic violence case reported by the wife.,"IPC 420, IPC 379"
+INC-01979,A person was grievously injured in a fight.,"IPC 304, IPC 307, IPC 323"
+INC-01980,A person was murdered in broad daylight.,"IPC 323, IPC 324, IPC 420"
+INC-01981,The assailant assaulted a woman in the market.,"IPC 325, IPC 392, IPC 498A"
+INC-01982,A person was murdered in broad daylight.,"IPC 354, IPC 392"
+INC-01983,The victim was attacked with a sharp weapon.,IPC 324
+INC-01984,An attempt to murder was thwarted by the police.,"IPC 325, IPC 302"
+INC-01985,Hurt caused during a heated altercation.,"IPC 324, IPC 420"
+INC-01986,An attempt to murder was thwarted by the police.,"IPC 304, IPC 323, IPC 307"
+INC-01987,A man was caught cheating someone in a business deal.,IPC 392
+INC-01988,A person was grievously injured in a fight.,IPC 498A
+INC-01989,An attempt to murder was thwarted by the police.,IPC 392
+INC-01990,A man was caught cheating someone in a business deal.,"IPC 498A, IPC 324"
+INC-01991,A car was stolen from the parking lot.,IPC 307
+INC-01992,Domestic violence case reported by the wife.,"IPC 354, IPC 307"
+INC-01993,The assailant assaulted a woman in the market.,IPC 354
+INC-01994,A person was murdered in broad daylight.,"IPC 304, IPC 325, IPC 323"
+INC-01995,Domestic violence case reported by the wife.,"IPC 323, IPC 420, IPC 302"
+INC-01996,An attempt to murder was thwarted by the police.,IPC 307
+INC-01997,Domestic violence case reported by the wife.,"IPC 302, IPC 324, IPC 498A"
+INC-01998,A robbery was carried out at the local bank.,"IPC 307, IPC 379"
+INC-01999,The assailant assaulted a woman in the market.,"IPC 307, IPC 324"
+INC-02000,The victim was attacked with a sharp weapon.,IPC 325
